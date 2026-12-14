@@ -1,0 +1,51 @@
+// Standard admin controls, scoped to this plugin.
+.wp-core-ui .wkodooconn-wrap,
+.wkodooconn-spa-container {
+ .wkodooconn-subtabs-wrap {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  width: 100%; clear: both; gap: 8px; margin: 8px 0 16px; border: 0;
+  .subsubsub {
+   float: none; display: flex; flex-wrap: wrap; gap: 0; margin: 0; padding: 0;
+   list-style: none; font-size: 13px; font-weight: 400; line-height: 2; color: #646970;
+   li { display: inline-block; margin: 0; padding: 0; white-space: nowrap; }
+   li > span[aria-hidden] { margin: 0 4px; color: #646970; }
+   a {
+    display: inline; padding: 0; border: 0; background: none;
+    color: #2271b1; font-size: 13px; font-weight: 400; text-decoration: none;
+    &:hover { color: #135e96; }
+    &:focus { color: #043959; box-shadow: 0 0 0 2px #2271b1; outline: 2px solid transparent; }
+    &.current { color: #000; font-weight: 600; border: 0; }
+   }
+  }
+ }
+ // Higher specificity is needed until older page-specific button utilities are removed.
+ .button.button-primary:not(.button-danger):not(.is-destructive),
+ .components-button.is-primary:not(.is-destructive) {
+  background: var(--wp-admin-theme-color, #2271b1) !important;
+  border: 1px solid var(--wp-admin-theme-color, #2271b1) !important;
+  color: #fff !important; border-radius: 3px !important;
+  min-height: 30px !important; height: auto !important; padding: 0 10px !important;
+  font-size: 13px !important; font-weight: 400 !important; line-height: 2.15384615 !important;
+  box-shadow: none !important; text-shadow: none !important; transform: none !important;
+  &:hover:not(:disabled):not([aria-disabled="true"]) {
+   background: var(--wp-admin-theme-color-darker-10, #135e96) !important;
+   border-color: var(--wp-admin-theme-color-darker-10, #135e96) !important;
+  }
+  &:focus-visible {
+   box-shadow: 0 0 0 1px #fff, 0 0 0 3px var(--wp-admin-theme-color, #2271b1) !important;
+   outline: 2px solid transparent !important;
+  }
+  &:active:not(:disabled) {
+   background: var(--wp-admin-theme-color-darker-20, #135e96) !important;
+   border-color: var(--wp-admin-theme-color-darker-20, #135e96) !important;
+  }
+  &:disabled, &[aria-disabled="true"], &.disabled {
+   background: #f6f7f7 !important; border-color: #dcdcde !important; color: #a7aaad !important;
+   opacity: 1 !important; box-shadow: none !important; cursor: default !important;
+  }
+ }
+ @media screen and (max-width: 782px) {
+  .button.button-primary:not(.button-danger):not(.is-destructive),
+  .components-button.is-primary:not(.is-destructive) { min-height: 40px !important; padding: 0 14px !important; font-size: 14px !important; }
+ }
+}

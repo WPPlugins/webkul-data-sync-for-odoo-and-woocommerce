@@ -1,0 +1,3826 @@
+# Copyright (C) 2026 Webkul
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Webkul Data Sync for Odoo and WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/webkul-data-sync-for-odoo-and-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T06:03:24+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: webkul-data-sync-for-odoo-and-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: webkul-data-sync-for-odoo-and-woocommerce.php
+#: templates/admin/layout/class-wkodooconn-header-view.php:23
+#: templates/admin/layout/class-wkodooconn-header-view.php:28
+#: webkul-data-sync-for-odoo-and-woocommerce.php:79
+msgid "Webkul Data Sync for Odoo and WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: webkul-data-sync-for-odoo-and-woocommerce.php
+msgid "Connect and synchronize products, categories, customers, and orders seamlessly between WooCommerce and Odoo ERP."
+msgstr ""
+
+#. Author of the plugin
+#: webkul-data-sync-for-odoo-and-woocommerce.php
+msgid "Webkul"
+msgstr ""
+
+#. Author URI of the plugin
+#: webkul-data-sync-for-odoo-and-woocommerce.php
+msgid "https://webkul.com/"
+msgstr ""
+
+#: api/class-wkodooconn-api.php:134
+msgid "Please provide all Odoo credentials (URL, Database, Username, and Password/API Key)."
+msgstr ""
+
+#: api/class-wkodooconn-api.php:182
+msgid "Authentication failed. Please verify your database name, username, and password."
+msgstr ""
+
+#: api/class-wkodooconn-api.php:213
+msgid "Please provide an Odoo Server URL."
+msgstr ""
+
+#. translators: %s: Error message
+#: api/class-wkodooconn-api.php:234
+msgid "Cannot reach Odoo server: %s"
+msgstr ""
+
+#. translators: %d: HTTP status code returned by Odoo.
+#: api/class-wkodooconn-api.php:365
+msgid "Odoo returned HTTP %d."
+msgstr ""
+
+#: api/class-wkodooconn-api.php:369
+msgid "Odoo returned an invalid JSON-RPC response."
+msgstr ""
+
+#: api/class-wkodooconn-api.php:373
+msgid "Odoo RPC error."
+msgstr ""
+
+#: api/class-wkodooconn-api.php:405
+msgid "Odoo connector credentials are not configured."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:121
+msgid "This order is already being exported."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:129
+msgid "Multiple Odoo orders use this source reference. Reconcile them before retrying."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:158
+msgid "This order is already being updated."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:205
+msgid "The mapped Odoo order no longer exists."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:214
+msgid "Order export requires complete line values."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:232
+msgid "Duplicate Odoo lines require manual reconciliation before exporting this order."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:247
+msgid "This Odoo order has additional lines that are not owned by this store. Reconcile them before exporting."
+msgstr ""
+
+#: api/orders/class-wkodooconn-orders-api.php:251
+msgid "Reconcile removed or renamed lines in Odoo before updating a confirmed order."
+msgstr ""
+
+#. translators: %d: odoo category id
+#: helper/categories/class-wkodooconn-categories-operations.php:107
+#: templates/admin/category/class-wkodooconn-category-list-table.php:498
+msgid "Odoo Category #%d"
+msgstr ""
+
+#: helper/categories/class-wkodooconn-categories-operations.php:164
+msgid "Invalid mapping payload."
+msgstr ""
+
+#: helper/categories/class-wkodooconn-categories-operations.php:169
+#: helper/customers/class-wkodooconn-customer-update.php:25
+#: helper/customers/class-wkodooconn-customer-update.php:103
+#: helper/customers/class-wkodooconn-customers-operations.php:504
+#: helper/customers/class-wkodooconn-customers-operations.php:527
+#: helper/orders/class-wkodooconn-order-update.php:25
+#: helper/orders/class-wkodooconn-order-update.php:103
+#: helper/products/class-wkodooconn-product-update.php:25
+#: helper/products/class-wkodooconn-product-update.php:106
+#: helper/products/class-wkodooconn-products-operations.php:660
+#: helper/products/class-wkodooconn-products-operations.php:683
+#: includes/admin/class-wkodooconn-admin-functions.php:529
+#: templates/admin/category/class-wkodooconn-category-list-table.php:341
+#: templates/admin/category/class-wkodooconn-category-list-table.php:359
+#: templates/admin/category/class-wkodooconn-category-list-table.php:364
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:476
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:484
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:240
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:396
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:404
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:237
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:460
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:468
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:254
+msgid "Permission denied."
+msgstr ""
+
+#. translators: %d: count of saved mappings
+#: helper/categories/class-wkodooconn-categories-operations.php:199
+msgid "%d category mapping(s) updated successfully."
+msgstr ""
+
+#: helper/connection/class-wkodooconn-connection-operations.php:57
+#: templates/admin/connection/class-wkodooconn-connection-view.php:267
+msgid "Connection established successfully with Odoo ERP!"
+msgstr ""
+
+#: helper/connection/class-wkodooconn-connection-operations.php:72
+msgid "All connection fields are required."
+msgstr ""
+
+#: helper/connection/class-wkodooconn-connection-operations.php:92
+#: templates/admin/layout/class-wkodooconn-notices-view.php:29
+msgid "Connection established and saved successfully!"
+msgstr ""
+
+#: helper/connection/class-wkodooconn-connection-operations.php:130
+msgid "Odoo ERP connection deleted successfully."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/customers/class-wkodooconn-customer-importer.php:46
+msgid "Customer updated in WooCommerce (#%d)."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/customers/class-wkodooconn-customer-importer.php:46
+msgid "Customer created in WooCommerce (#%d)."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/customers/class-wkodooconn-customer-importer.php:46
+msgid "Failed to save customer in WooCommerce."
+msgstr ""
+
+#. translators: 1: WooCommerce order ID, 2: Result.
+#: helper/customers/class-wkodooconn-customer-sync.php:73
+#: helper/customers/class-wkodooconn-customer-sync.php:74
+#: helper/customers/class-wkodooconn-customer-update-worker.php:29
+#: helper/customers/class-wkodooconn-customers-operations.php:76
+#: helper/orders/class-wkodooconn-order-sync.php:77
+#: helper/orders/class-wkodooconn-order-sync.php:81
+#: helper/orders/class-wkodooconn-order-update-worker.php:27
+#: helper/orders/class-wkodooconn-orders-operations.php:148
+#: helper/products/class-wkodooconn-product-sync.php:82
+#: helper/products/class-wkodooconn-products-operations.php:172
+msgid "Excluded from synchronization."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:80
+#: helper/customers/class-wkodooconn-customer-sync.php:81
+#: helper/customers/class-wkodooconn-customer-sync.php:82
+msgid "Customer not found."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:103
+#: helper/orders/class-wkodooconn-order-sync.php:137
+#: helper/products/class-wkodooconn-product-sync.php:111
+#: queue/class-wkodooconn-order-export-queue.php:109
+#: queue/class-wkodooconn-product-export-queue.php:102
+msgid "Odoo did not accept the export."
+msgstr ""
+
+#. translators: %d: Odoo partner ID.
+#: helper/customers/class-wkodooconn-customer-sync.php:115
+msgid "Updated on Odoo (#%d)."
+msgstr ""
+
+#. translators: %d: Odoo partner ID.
+#: helper/customers/class-wkodooconn-customer-sync.php:115
+msgid "Created on Odoo (#%d)."
+msgstr ""
+
+#. translators: %s: Customer name
+#: helper/customers/class-wkodooconn-customer-sync.php:117
+msgid "Exported customer \"%s\" to Odoo"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:128
+msgid "Customer export completed."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:170
+#: helper/customers/class-wkodooconn-customers-operations.php:207
+msgid "No customer partners returned from Odoo."
+msgstr ""
+
+#. translators: 1: Record name, 2: Odoo ID, 3: WooCommerce ID
+#: helper/customers/class-wkodooconn-customer-sync.php:220
+#: helper/customers/class-wkodooconn-customers-operations.php:251
+#: helper/products/class-wkodooconn-product-sync.php:233
+#: helper/products/class-wkodooconn-products-operations.php:382
+msgid "Skipped \"%1$s\" (#%2$d): already mapped to WooCommerce (#%3$d)"
+msgstr ""
+
+#. translators: %s: Customer name
+#: helper/customers/class-wkodooconn-customer-sync.php:283
+msgid "Imported customer \"%s\" from Odoo"
+msgstr ""
+
+#. translators: 1: Customer name, 2: Odoo ID
+#: helper/customers/class-wkodooconn-customer-sync.php:286
+msgid "Imported customer \"%1$s\" (#%2$d)"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:297
+msgid "Customer import completed."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:370
+#: helper/orders/class-wkodooconn-order-sync.php:390
+#: helper/products/class-wkodooconn-product-sync.php:378
+msgid "Updated"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:370
+#: helper/orders/class-wkodooconn-order-sync.php:390
+#: helper/products/class-wkodooconn-product-sync.php:378
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:233
+#: assets/js/admin.js:7
+#: assets/js/admin.js:29
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:565
+#: src/js/admin/pages/customers.js:740
+#: src/js/admin/pages/orders.js:565
+#: src/js/admin/pages/orders.js:740
+#: src/js/admin/pages/products.js:576
+#: src/js/admin/pages/products.js:751
+msgid "Created"
+msgstr ""
+
+#. translators: 1: Action verb, 2: Record name, 3: WooCommerce ID
+#: helper/customers/class-wkodooconn-customer-sync.php:373
+#: helper/products/class-wkodooconn-product-sync.php:381
+msgid "%1$s \"%2$s\" in WooCommerce (#%3$d)"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:378
+#: helper/customers/class-wkodooconn-customers-operations.php:417
+msgid "Failed to create WordPress user for customer."
+msgstr ""
+
+#. translators: %s: Customer name
+#: helper/customers/class-wkodooconn-customer-sync.php:382
+msgid "Failed to create customer \"%s\""
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-sync.php:399
+msgid "Customer creation finished."
+msgstr ""
+
+#. translators: 1: Customer name, 2: WooCommerce user ID, 3: Result.
+#: helper/customers/class-wkodooconn-customer-sync.php:422
+msgid "%1$s (WooCommerce #%2$d): %3$s"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update-worker.php:20
+msgid "Missing customer"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update-worker.php:25
+msgid "The customer or its Odoo mapping changed. Link it again before updating."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update-worker.php:34
+msgid "This Odoo customer has duplicate WooCommerce mappings. Resolve them before updating."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update-worker.php:41
+msgid "The mapped customer could not be found in Odoo."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update-worker.php:44
+msgid "The customer mapping changed during the update."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update-worker.php:58
+msgid "Odoo returned an invalid customer email address."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update-worker.php:72
+msgid "Unable to resolve the customer country or state from Odoo."
+msgstr ""
+
+#. translators: 1: Customer name, 2: WooCommerce ID, 3: Odoo ID.
+#: helper/customers/class-wkodooconn-customer-update-worker.php:86
+msgid "Updated customer \"%1$s\" (WooCommerce #%2$d) from Odoo #%3$d."
+msgstr ""
+
+#. translators: 1: Customer name, 2: WooCommerce ID, 3: Outcome reason.
+#: helper/customers/class-wkodooconn-customer-update-worker.php:95
+msgid "Customer \"%1$s\" (WooCommerce #%2$d): %3$s"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update.php:29
+#: helper/orders/class-wkodooconn-order-update.php:29
+#: helper/products/class-wkodooconn-product-update.php:29
+msgid "Configure the Odoo connection first."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update.php:33
+msgid "Select between 1 and 1,000 mapped customers."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update.php:37
+#: helper/orders/class-wkodooconn-order-update.php:37
+#: helper/products/class-wkodooconn-product-update.php:40
+msgid "A sync chunk is still finishing. Try again shortly."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update.php:43
+#: helper/orders/class-wkodooconn-order-update.php:43
+#: helper/products/class-wkodooconn-product-update.php:46
+msgid "Finish or cancel the current sync job first."
+msgstr ""
+
+#. translators: %d: WooCommerce customer ID.
+#: helper/customers/class-wkodooconn-customer-update.php:50
+msgid "Customer #%d cannot be updated. Select existing customers you can edit and link each one with Odoo first."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update.php:54
+msgid "Updating selected WooCommerce customers from Odoo…"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update.php:85
+#: helper/orders/class-wkodooconn-order-update.php:85
+#: helper/products/class-wkodooconn-product-update.php:88
+msgid "The background update could not be scheduled. Check Action Scheduler and try again."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customer-update.php:108
+msgid "This update is no longer available to retry. Select the customers again."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-helper.php:59
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:288
+msgid "Guest Customer"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:23
+#: helper/orders/class-wkodooconn-orders-operations.php:95
+#: helper/products/class-wkodooconn-products-operations.php:97
+#: helper/products/class-wkodooconn-products-operations.php:302
+msgid "Odoo is not configured. Please check Connection tab."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:64
+msgid "No customers found to export."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:85
+msgid "Customer user not found."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:155
+#: helper/customers/class-wkodooconn-customers-operations.php:344
+msgid "Customer sync result"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:166
+msgid "Exported %1 of %2 customers..."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:180
+#: helper/orders/class-wkodooconn-orders-operations.php:256
+#: helper/products/class-wkodooconn-products-operations.php:307
+msgid "API connection unavailable."
+msgstr ""
+
+#. translators: 1: Count of imported customers, 2: Total count
+#: helper/customers/class-wkodooconn-customers-operations.php:357
+msgid "Imported %1$d of %2$d customers from Odoo..."
+msgstr ""
+
+#. translators: %d: Remaining count
+#: helper/customers/class-wkodooconn-customers-operations.php:433
+msgid "%d customers remaining to create in WooCommerce..."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:447
+#: helper/customers/class-wkodooconn-customers-operations.php:524
+msgid "Invalid customer ID."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:456
+msgid "Imported customer not found."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:463
+msgid "Failed to create customer user."
+msgstr ""
+
+#. translators: 1: Customer name, 2: User ID
+#: helper/customers/class-wkodooconn-customers-operations.php:478
+msgid "Customer \"%1$s\" updated in WooCommerce (#%2$d)."
+msgstr ""
+
+#. translators: 1: Customer name, 2: User ID
+#: helper/customers/class-wkodooconn-customers-operations.php:484
+msgid "Customer \"%1$s\" created in WooCommerce (#%2$d)."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:501
+msgid "Invalid user ID."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:509
+msgid "Failed to delete customer user."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:512
+msgid "Customer user deleted."
+msgstr ""
+
+#. translators: %d: Customer ID
+#: helper/customers/class-wkodooconn-customers-operations.php:537
+msgid "Cleared Odoo mapping for customer #%d"
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:540
+msgid "Customer mapping cleared successfully."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:552
+#: helper/orders/class-wkodooconn-orders-operations.php:560
+#: helper/products/class-wkodooconn-products-operations.php:716
+msgid "Invalid ID."
+msgstr ""
+
+#: helper/customers/class-wkodooconn-customers-operations.php:563
+msgid "Imported customer staging record deleted."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:31
+msgid "Could not clear activity logs."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:34
+msgid "All sync logs cleared."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:46
+msgid "Invalid log entry ID."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:54
+msgid "Log entry could not be deleted."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:57
+msgid "Log entry deleted."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:105
+msgid "Invalid log file."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:116
+msgid "Log file cleared."
+msgstr ""
+
+#: helper/monitor/class-wkodooconn-monitor-operations.php:119
+msgid "Log file could not be cleared."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-import-data.php:27
+msgid "Required Odoo order data is missing."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-import-data.php:77
+msgid "Some Odoo order lines could not be read."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-import-data.php:102
+msgid "This order has unsupported compound or grouped taxes. Configure a supported tax mapping before importing."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-import-data.php:110
+msgid "Create a matching WooCommerce tax rate for this order before importing."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-import-data.php:118
+msgid "Odoo order lines do not reconcile with its total."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/orders/class-wkodooconn-order-importer.php:47
+msgid "Order updated in WooCommerce (#%d)."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/orders/class-wkodooconn-order-importer.php:47
+msgid "Order created in WooCommerce (#%d)."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/orders/class-wkodooconn-order-importer.php:47
+msgid "Failed to save order in WooCommerce."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-importer.php:61
+msgid "Odoo returned a different order than requested."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-importer.php:65
+msgid "This order is already being imported."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-importer.php:75
+msgid "The order mapping changed or is duplicated. Resolve its mapping before updating."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-importer.php:162
+msgid "This order contains locally managed lines. Reconcile them before importing."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-importer.php:165
+msgid "Multiple WooCommerce lines share an Odoo mapping. Reconcile them before importing."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-sync.php:62
+#: helper/orders/class-wkodooconn-order-sync.php:167
+msgid "Order export completed."
+msgstr ""
+
+#. translators: 1: WooCommerce order ID, 2: Result.
+#: helper/orders/class-wkodooconn-order-sync.php:81
+#: helper/orders/class-wkodooconn-order-sync.php:94
+msgid "Order #%1$d: %2$s"
+msgstr ""
+
+#. translators: 1: WooCommerce order ID, 2: Result.
+#: helper/orders/class-wkodooconn-order-sync.php:90
+#: helper/orders/class-wkodooconn-order-sync.php:94
+#: helper/orders/class-wkodooconn-order-sync.php:97
+#: helper/orders/class-wkodooconn-orders-operations.php:157
+msgid "Order not found."
+msgstr ""
+
+#. translators: 1: Order number, 2: Error
+#: helper/orders/class-wkodooconn-order-sync.php:146
+msgid "Failed to export order #%1$s: %2$s"
+msgstr ""
+
+#. translators: 1: WooCommerce order number, 2: Odoo order ID.
+#: helper/orders/class-wkodooconn-order-sync.php:151
+#: helper/orders/class-wkodooconn-order-sync.php:154
+msgid "Updated order #%1$s on Odoo (#%2$d)."
+msgstr ""
+
+#. translators: 1: WooCommerce order number, 2: Odoo order ID.
+#: helper/orders/class-wkodooconn-order-sync.php:151
+#: helper/orders/class-wkodooconn-order-sync.php:154
+msgid "Created order #%1$s on Odoo (#%2$d)."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-sync.php:205
+#: helper/orders/class-wkodooconn-orders-operations.php:63
+#: helper/orders/class-wkodooconn-orders-operations.php:279
+msgid "No orders returned from Odoo."
+msgstr ""
+
+#. translators: 1: Order number, 2: Odoo ID, 3: WC ID
+#: helper/orders/class-wkodooconn-order-sync.php:251
+#: helper/orders/class-wkodooconn-orders-operations.php:320
+msgid "Skipped order \"%1$s\" (#%2$d): already mapped to WooCommerce (#%3$d)"
+msgstr ""
+
+#. translators: %s: Order number
+#: helper/orders/class-wkodooconn-order-sync.php:303
+msgid "Imported order \"%s\" from Odoo"
+msgstr ""
+
+#. translators: 1: Order number, 2: Odoo ID
+#: helper/orders/class-wkodooconn-order-sync.php:306
+msgid "Imported order \"%1$s\" (#%2$d)"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-sync.php:317
+msgid "Order import completed."
+msgstr ""
+
+#. translators: 1: Action verb, 2: Order number, 3: WC ID
+#: helper/orders/class-wkodooconn-order-sync.php:393
+msgid "%1$s order \"%2$s\" in WooCommerce (#%3$d)"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-sync.php:398
+#: helper/orders/class-wkodooconn-orders-operations.php:476
+#: helper/orders/class-wkodooconn-orders-operations.php:522
+msgid "Failed to create WooCommerce order."
+msgstr ""
+
+#. translators: 1: Order number, 2: Error.
+#: helper/orders/class-wkodooconn-order-sync.php:402
+msgid "Failed to create order \"%1$s\": %2$s"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-sync.php:419
+msgid "Order creation finished."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-update-worker.php:18
+msgid "Missing order"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-update-worker.php:23
+msgid "The order or its Odoo mapping changed. Link it again before updating."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-update-worker.php:34
+msgid "The mapped order could not be updated."
+msgstr ""
+
+#. translators: 1: Order name, 2: WooCommerce ID, 3: Odoo ID.
+#: helper/orders/class-wkodooconn-order-update-worker.php:37
+msgid "Updated order \"%1$s\" (WooCommerce #%2$d) from Odoo #%3$d."
+msgstr ""
+
+#. translators: 1: Order name, 2: WooCommerce ID, 3: Outcome reason.
+#: helper/orders/class-wkodooconn-order-update-worker.php:46
+msgid "Order \"%1$s\" (WooCommerce #%2$d): %3$s"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-update.php:33
+msgid "Select between 1 and 1,000 mapped orders."
+msgstr ""
+
+#. translators: %d: WooCommerce order ID.
+#: helper/orders/class-wkodooconn-order-update.php:50
+msgid "Order #%d cannot be updated. Select existing orders you can edit and link each one with Odoo first."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-update.php:54
+msgid "Updating selected WooCommerce orders from Odoo…"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-order-update.php:108
+msgid "This update is no longer available to retry. Select the orders again."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:118
+msgid "Select an Odoo pricelist matching the order currency in Order Settings."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:184
+msgid "Export or map every order product before exporting the order."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:188
+msgid "The mapped Odoo product has no available unit of measure."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:212
+msgid "Order service products are being prepared. Retry shortly."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:218
+msgid "The Odoo shipping or fee service product is ambiguous or invalid."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:223
+msgid "WooCommerce Shipping"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:223
+msgid "WooCommerce Fees"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:225
+msgid "The Odoo service product could not be created."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:246
+msgid "Compound or missing tax rates require manual reconciliation before export."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-helper.php:250
+msgid "Configure one matching exclusive Odoo sales tax before exporting this order."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:25
+#: helper/products/class-wkodooconn-products-operations.php:25
+msgid "Queue manager unavailable."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:37
+msgid "No WooCommerce orders found to export."
+msgstr ""
+
+#. translators: 1: Count of orders, 2: Count of batches
+#: helper/orders/class-wkodooconn-orders-operations.php:46
+msgid "Scheduled background export for %1$d orders across %2$d Action Scheduler batch(es)."
+msgstr ""
+
+#. translators: 1: Count of orders, 2: Count of batches
+#: helper/orders/class-wkodooconn-orders-operations.php:74
+msgid "Scheduled background import for %1$d Odoo orders across %2$d Action Scheduler batch(es)."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:135
+msgid "No orders found to export."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:231
+#: helper/orders/class-wkodooconn-orders-operations.php:403
+msgid "Order sync result"
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:242
+msgid "Exported %1 of %2 orders..."
+msgstr ""
+
+#. translators: 1: Count of imported orders, 2: Total count
+#: helper/orders/class-wkodooconn-orders-operations.php:416
+msgid "Imported %1$d of %2$d orders from Odoo..."
+msgstr ""
+
+#. translators: %d: Remaining count
+#: helper/orders/class-wkodooconn-orders-operations.php:492
+msgid "%d orders remaining to create in WooCommerce..."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:506
+msgid "Invalid order ID."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:515
+msgid "Imported order not found."
+msgstr ""
+
+#. translators: 1: Order ID, 2: Order name
+#: helper/orders/class-wkodooconn-orders-operations.php:537
+msgid "WooCommerce order #%1$d updated from \"%2$s\"."
+msgstr ""
+
+#. translators: 1: Order ID, 2: Order name
+#: helper/orders/class-wkodooconn-orders-operations.php:543
+msgid "WooCommerce order #%1$d created from \"%2$s\"."
+msgstr ""
+
+#: helper/orders/class-wkodooconn-orders-operations.php:571
+msgid "Imported order staging record deleted."
+msgstr ""
+
+#: helper/payments/class-wkodooconn-payments-helper.php:39
+msgid "Connect to Odoo before mapping eCommerce payments."
+msgstr ""
+
+#: helper/payments/class-wkodooconn-payments-helper.php:55
+msgid "Odoo returned an invalid payment provider response. Please try refreshing."
+msgstr ""
+
+#: helper/payments/class-wkodooconn-payments-helper.php:68
+msgid "Test mode"
+msgstr ""
+
+#: helper/payments/class-wkodooconn-payments-helper.php:77
+msgid "Invalid payment mapping."
+msgstr ""
+
+#: helper/payments/class-wkodooconn-payments-helper.php:87
+msgid "Select a registered WooCommerce gateway and an Odoo eCommerce payment provider."
+msgstr ""
+
+#: helper/payments/class-wkodooconn-payments-helper.php:94
+msgid "A selected Odoo eCommerce payment provider is unavailable. Refresh the list and select it again."
+msgstr ""
+
+#: helper/payments/class-wkodooconn-payments-operations.php:56
+msgid "Payment mappings saved successfully."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/products/class-wkodooconn-product-importer.php:48
+msgid "Product updated in WooCommerce (#%d)."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/products/class-wkodooconn-product-importer.php:48
+msgid "Product created in WooCommerce (#%d)."
+msgstr ""
+
+#. translators: %d: WooCommerce record ID.
+#: helper/products/class-wkodooconn-product-importer.php:48
+msgid "Failed to save product in WooCommerce."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-sync.php:89
+#: helper/products/class-wkodooconn-product-sync.php:91
+#: helper/products/class-wkodooconn-products-operations.php:181
+#: queue/class-wkodooconn-product-export-queue.php:60
+msgid "Product not found."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-sync.php:90
+msgid "Product not found"
+msgstr ""
+
+#. translators: %s: Product name
+#: helper/products/class-wkodooconn-product-sync.php:124
+msgid "Exported product \"%s\" to Odoo"
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-sync.php:137
+msgid "Product export completed."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-sync.php:179
+#: helper/products/class-wkodooconn-products-operations.php:65
+#: helper/products/class-wkodooconn-products-operations.php:335
+msgid "No products returned from Odoo."
+msgstr ""
+
+#. translators: %s: Product name
+#: helper/products/class-wkodooconn-product-sync.php:293
+msgid "Imported product \"%s\" from Odoo"
+msgstr ""
+
+#. translators: 1: Product name, 2: Odoo ID
+#: helper/products/class-wkodooconn-product-sync.php:296
+msgid "Imported \"%1$s\" (#%2$d)"
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-sync.php:307
+msgid "Product import completed."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-sync.php:386
+#: helper/products/class-wkodooconn-products-operations.php:552
+msgid "Failed to save product in WooCommerce catalog."
+msgstr ""
+
+#. translators: %s: Product name
+#: helper/products/class-wkodooconn-product-sync.php:390
+msgid "Failed to create \"%s\""
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-sync.php:407
+msgid "Catalog creation finished."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update-worker.php:20
+msgid "Missing product"
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update-worker.php:25
+msgid "The product or its Odoo mapping changed. Link it again before updating."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update-worker.php:29
+msgid "Excluded from synchronization or updates to existing products are disabled."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update-worker.php:34
+msgid "This Odoo product has ambiguous WooCommerce mappings. Resolve the duplicate mappings first."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update-worker.php:41
+msgid "The mapped product could not be found in Odoo."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update-worker.php:47
+msgid "The selected product mapping changed during the update."
+msgstr ""
+
+#. translators: 1: Product name, 2: WooCommerce ID, 3: Odoo ID.
+#: helper/products/class-wkodooconn-product-update-worker.php:60
+msgid "Updated \"%1$s\" (WooCommerce #%2$d) from Odoo #%3$d."
+msgstr ""
+
+#. translators: 1: Product name, 2: WooCommerce ID, 3: Outcome reason.
+#: helper/products/class-wkodooconn-product-update-worker.php:69
+msgid "\"%1$s\" (WooCommerce #%2$d): %3$s"
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update.php:32
+msgid "Enable updates to existing products in Product Settings first."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update.php:36
+msgid "Select between 1 and 1,000 mapped products."
+msgstr ""
+
+#. translators: %d: WooCommerce product ID.
+#: helper/products/class-wkodooconn-product-update.php:53
+msgid "Product #%d cannot be updated. Select existing products you can edit and link each one with Odoo first."
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update.php:57
+msgid "Updating selected WooCommerce products from Odoo…"
+msgstr ""
+
+#: helper/products/class-wkodooconn-product-update.php:111
+msgid "This update is no longer available to retry. Select the products again."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:39
+msgid "No published WooCommerce products found to export."
+msgstr ""
+
+#. translators: 1: Count of products, 2: Count of batches
+#: helper/products/class-wkodooconn-products-operations.php:48
+msgid "Scheduled background export for %1$d products across %2$d Action Scheduler batch(es)."
+msgstr ""
+
+#. translators: 1: Count of products, 2: Count of batches
+#: helper/products/class-wkodooconn-products-operations.php:76
+msgid "Scheduled background import for %1$d Odoo products across %2$d Action Scheduler batch(es)."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:161
+msgid "No products found to export."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:194
+msgid "Could not prepare product data payload."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:223
+msgid "Odoo API rejected product creation."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:272
+#: helper/products/class-wkodooconn-products-operations.php:473
+msgid "Product sync result"
+msgstr ""
+
+#. translators: 1: Done count, 2: Total count
+#: helper/products/class-wkodooconn-products-operations.php:285
+msgid "Exported %1$d of %2$d products..."
+msgstr ""
+
+#. translators: 1: Done count, 2: Total count
+#: helper/products/class-wkodooconn-products-operations.php:486
+msgid "Imported %1$d of %2$d products from Odoo..."
+msgstr ""
+
+#. translators: %d: count of remaining products
+#: helper/products/class-wkodooconn-products-operations.php:586
+msgid "%d products remaining to create in WooCommerce..."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:602
+#: helper/products/class-wkodooconn-products-operations.php:657
+#: helper/products/class-wkodooconn-products-operations.php:680
+msgid "Invalid product ID."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:611
+msgid "Imported product not found."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:618
+#: assets/js/admin.js:43
+#: src/js/admin/pages/products.js:1267
+msgid "Failed to create WooCommerce product."
+msgstr ""
+
+#. translators: 1: Product name, 2: WooCommerce ID
+#: helper/products/class-wkodooconn-products-operations.php:634
+msgid "\"%1$s\" was updated in WooCommerce (#%2$d) and moved to Exported Products."
+msgstr ""
+
+#. translators: 1: Product name, 2: WooCommerce ID
+#: helper/products/class-wkodooconn-products-operations.php:640
+msgid "\"%1$s\" was created in WooCommerce (#%2$d) and moved to Exported Products."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:665
+msgid "Failed to delete WooCommerce product."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:668
+msgid "WooCommerce product deleted."
+msgstr ""
+
+#. translators: %d: Product ID
+#: helper/products/class-wkodooconn-products-operations.php:701
+msgid "Cleared Odoo mapping for product #%d"
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:704
+msgid "Product mapping cleared successfully."
+msgstr ""
+
+#: helper/products/class-wkodooconn-products-operations.php:727
+#: assets/js/admin.js:51
+#: src/js/admin/pages/products.js:1369
+msgid "Imported product deleted."
+msgstr ""
+
+#: helper/settings/class-wkodooconn-settings-operations.php:109
+msgid "Settings saved successfully."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-jobs.php:123
+msgid "The sync recovery action could not be scheduled."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-jobs.php:127
+msgid "This sync job requires an inactive extension."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-jobs.php:131
+msgid "Unsupported sync mode."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-jobs.php:157
+msgid "Unsupported sync entity."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:20
+msgid "A sync chunk is still finishing. Retry this action shortly."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:42
+msgid "Invalid job data."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:47
+msgid "This sync job is no longer active."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:73
+msgid "The active sync job has changed. Reload the page before closing its panel."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:76
+msgid "Finish or cancel the sync job before closing its panel."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:117
+msgid "Synchronization is busy. Try again shortly."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:123
+msgid "Finish or cancel the active synchronization before starting another."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:139
+msgid "Unsupported sync entity or mode."
+msgstr ""
+
+#. translators: %s: Entity name
+#: helper/sync/class-wkodooconn-sync-operations.php:145
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:22
+msgid "Syncing %s..."
+msgstr ""
+
+#. translators: %s: Entity name
+#: helper/sync/class-wkodooconn-sync-operations.php:145
+#: includes/admin/class-wkodooconn-admin-page.php:284
+#: templates/admin/category/class-wkodooconn-category-list-table.php:58
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:227
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:219
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:267
+#: templates/admin/settings/class-wkodooconn-settings-template.php:136
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:22
+msgid "Products"
+msgstr ""
+
+#. translators: %s: Entity name
+#: helper/sync/class-wkodooconn-sync-operations.php:145
+#: includes/admin/class-wkodooconn-admin-page.php:287
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:228
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:220
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:268
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:22
+msgid "Customers"
+msgstr ""
+
+#. translators: %s: Entity name
+#: helper/sync/class-wkodooconn-sync-operations.php:145
+#: includes/admin/class-wkodooconn-admin-page.php:290
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:229
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:221
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:269
+#: templates/admin/settings/class-wkodooconn-settings-template.php:140
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:22
+msgid "Orders"
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:238
+msgid "Sync paused by user."
+msgstr ""
+
+#: helper/sync/class-wkodooconn-sync-operations.php:274
+msgid "Sync resumed by user."
+msgstr ""
+
+#. translators: %d: number of remaining items
+#: helper/sync/class-wkodooconn-sync-operations.php:310
+msgid "Sync process cancelled by user. %d queued items cancelled."
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-functions.php:516
+msgid "Invalid settings tab."
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-functions.php:525
+msgid "Invalid security token."
+msgstr ""
+
+#. translators: %s: Name of the invalid form field.
+#: includes/admin/class-wkodooconn-admin-input.php:35
+msgid "Invalid value for %s."
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:42
+msgid "Odoo Connector"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:89
+msgid "Imported Products per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:101
+msgid "Products per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:118
+msgid "Imported Customers per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:130
+msgid "Customers per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:147
+msgid "Imported Orders per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:159
+msgid "Orders per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:176
+msgid "Sync Logs per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:195
+msgid "Categories per page"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:275
+msgid "Dashboard"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:278
+msgid "Connection"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:281
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+msgid "Category"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:293
+msgid "Sync Monitor"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:296
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-wkodooconn-admin-page.php:310
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#. translators: %s: Sync job title.
+#: includes/background/class-wkodooconn-background-sync.php:219
+msgid "Started background job: %s"
+msgstr ""
+
+#. translators: 1: Entity label, 2: Sync direction, 3: WooCommerce ID, 4: Odoo ID.
+#: includes/monitor/class-wkodooconn-monitor.php:75
+msgid "%1$s %2$s completed: WooCommerce #%3$d, Odoo #%4$d."
+msgstr ""
+
+#. translators: 1: Entity label, 2: Sync direction, 3: WooCommerce ID, 4: Odoo ID.
+#: includes/monitor/class-wkodooconn-monitor.php:75
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:48
+msgid "Product"
+msgstr ""
+
+#. translators: 1: Entity label, 2: Sync direction, 3: WooCommerce ID, 4: Odoo ID.
+#: includes/monitor/class-wkodooconn-monitor.php:75
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:43
+msgid "Order"
+msgstr ""
+
+#. translators: 1: Entity label, 2: Sync direction, 3: WooCommerce ID, 4: Odoo ID.
+#: includes/monitor/class-wkodooconn-monitor.php:75
+msgid "import"
+msgstr ""
+
+#. translators: 1: Entity label, 2: Sync direction, 3: WooCommerce ID, 4: Odoo ID.
+#: includes/monitor/class-wkodooconn-monitor.php:75
+msgid "export"
+msgstr ""
+
+#: includes/monitor/class-wkodooconn-monitor.php:78
+msgid "Sync returned an empty or unsuccessful result."
+msgstr ""
+
+#. translators: 1: Odoo model name, 2: API method name.
+#: includes/monitor/class-wkodooconn-monitor.php:98
+msgid "%1$s.%2$s failed."
+msgstr ""
+
+#. translators: 1: Odoo model name, 2: API method name.
+#: includes/monitor/class-wkodooconn-monitor.php:98
+msgid "%1$s.%2$s completed."
+msgstr ""
+
+#. translators: 1: Job identifier, 2: Job status.
+#: includes/monitor/class-wkodooconn-monitor.php:110
+msgid "Sync job %1$s: %2$s"
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:122
+#: queue/class-wkodooconn-action-scheduler-queue.php:169
+msgid "Action Scheduler is unavailable."
+msgstr ""
+
+#. translators: %s: Action Scheduler hook name.
+#: queue/class-wkodooconn-action-scheduler-queue.php:123
+msgid "Action Scheduler is not available to enqueue %s."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:139
+msgid "Sync batch queued."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:139
+msgid "Failed to enqueue sync batch."
+msgstr ""
+
+#. translators: 1: Item count, 2: Batch count, 3: Hook name, 4: Scheduler group.
+#: queue/class-wkodooconn-action-scheduler-queue.php:147
+msgid "Enqueued %1$d items across %2$d Action Scheduler job(s) for hook [%3$s] under group [%4$s]."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:178
+msgid "Sync item queued."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:178
+msgid "Failed to enqueue sync item."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:230
+msgid "Queued sync requires an inactive extension."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:238
+msgid "Sync requested a retry."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:245
+msgid "Failed to schedule sync recovery."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:247
+msgid "Failed sync item scheduled for retry."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:250
+msgid "Sync retry limit reached. Review the error and retry the record manually."
+msgstr ""
+
+#. translators: 1: Queue hook name, 2: Error message.
+#: queue/class-wkodooconn-action-scheduler-queue.php:253
+msgid "Exception in [%1$s] item processing: %2$s"
+msgstr ""
+
+#. translators: 1: Queue hook name, 2: Remaining item count.
+#: queue/class-wkodooconn-action-scheduler-queue.php:262
+msgid "Resource budget reached in [%1$s]. Rescheduling %2$d remaining items."
+msgstr ""
+
+#: queue/class-wkodooconn-action-scheduler-queue.php:359
+msgid "Pending sync batches cancelled."
+msgstr ""
+
+#. translators: 1: Queue hook name, 2: Scheduler group.
+#: queue/class-wkodooconn-action-scheduler-queue.php:360
+msgid "Cancelled all scheduled actions for hook [%1$s] in group [%2$s]."
+msgstr ""
+
+#: queue/class-wkodooconn-order-export-queue.php:64
+msgid "WooCommerce order could not be loaded or created."
+msgstr ""
+
+#: queue/class-wkodooconn-order-export-queue.php:65
+#: queue/class-wkodooconn-order-export-queue.php:114
+#: queue/class-wkodooconn-order-import-queue.php:51
+#: queue/class-wkodooconn-product-export-queue.php:61
+#: queue/class-wkodooconn-product-export-queue.php:71
+#: queue/class-wkodooconn-product-export-queue.php:107
+#: queue/class-wkodooconn-product-import-queue.php:61
+msgid "Synchronization failed. See the sync monitor for details."
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-order-export-queue.php:112
+msgid "Failed to export WooCommerce order #%1$s to Odoo: "
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-order-export-queue.php:119
+msgid "Successfully exported WooCommerce order #%1$s to Odoo sale order #%2$s"
+msgstr ""
+
+#: queue/class-wkodooconn-order-export-queue.php:130
+msgid "Order bulk export batch completed."
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-order-import-queue.php:49
+msgid "Failed to fetch Odoo order #%1$s: "
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-order-import-queue.php:49
+#: queue/class-wkodooconn-product-import-queue.php:59
+msgid "Empty response"
+msgstr ""
+
+#: queue/class-wkodooconn-order-import-queue.php:57
+msgid "Order import failed. See the sync monitor for details."
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-order-import-queue.php:61
+msgid "Successfully imported Odoo order #%1$s into WooCommerce order #%2$s"
+msgstr ""
+
+#: queue/class-wkodooconn-order-import-queue.php:72
+msgid "Order bulk import batch completed."
+msgstr ""
+
+#: queue/class-wkodooconn-product-export-queue.php:70
+msgid "Could not prepare export data."
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-product-export-queue.php:105
+msgid "Failed to export WooCommerce product #%1$s to Odoo: "
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-product-export-queue.php:115
+msgid "Successfully exported WooCommerce product #%1$s to Odoo #%2$s"
+msgstr ""
+
+#: queue/class-wkodooconn-product-export-queue.php:126
+msgid "Product bulk export batch completed."
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-product-import-queue.php:59
+msgid "Failed to fetch Odoo product #%1$s: "
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-product-import-queue.php:100
+msgid "Successfully imported Odoo variable product #%1$s into WooCommerce product #%2$s"
+msgstr ""
+
+#. translators: Numbered placeholders are record IDs in the order named in the message.
+#: queue/class-wkodooconn-product-import-queue.php:187
+msgid "Successfully imported Odoo product #%1$s into WooCommerce product #%2$s"
+msgstr ""
+
+#: queue/class-wkodooconn-product-import-queue.php:198
+msgid "Product bulk import batch completed."
+msgstr ""
+
+#: queue/class-wkodooconn-queue-manager.php:243
+msgid "Cancelled all Action Scheduler jobs for group: "
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:55
+msgid "WooCommerce Category"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:56
+msgid "Mapped Odoo Category"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:57
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:43
+msgid "Odoo ID"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:59
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:47
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:45
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:46
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:47
+#: templates/admin/settings/class-wkodooconn-settings-template.php:703
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:278
+msgid "Status"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:82
+#: templates/admin/category/class-wkodooconn-category-list-table.php:243
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:378
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:360
+msgid "Clear Mapping"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:168
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:306
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:215
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:274
+msgid "All"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:175
+msgid "Mapped"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:182
+msgid "Unmapped"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:216
+msgid "Parent"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:251
+msgid "Edit Mapping"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:258
+#: templates/admin/category/class-wkodooconn-category-view.php:50
+msgid "Map Category"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:313
+#: templates/admin/connection/class-wkodooconn-connection-view.php:47
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:141
+msgid "Connected"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-list-table.php:315
+msgid "Not Mapped"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:43
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:163
+msgid "Category Mapping"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:44
+msgid "Link your WooCommerce product categories with corresponding Odoo categories."
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:66
+msgid "Add Another Row"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:70
+#: templates/admin/category/class-wkodooconn-category-view.php:158
+msgid "Save Mappings"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:83
+msgid "Connected Categories"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:84
+msgid "Overview of all WooCommerce product categories and their mapped Odoo counterparts."
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:98
+msgid "Search Categories"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:115
+msgid "-- Select WooCommerce Category --"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:130
+msgid "-- Select Odoo Category --"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:138
+msgid "Odoo not connected (Configure in Connection tab)"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:142
+msgid "Remove Row"
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:155
+msgid "Please select both a WooCommerce category and an Odoo category to save."
+msgstr ""
+
+#: templates/admin/category/class-wkodooconn-category-view.php:156
+#: templates/admin/connection/class-wkodooconn-connection-view.php:269
+#: templates/admin/settings/class-wkodooconn-settings-template.php:773
+msgid "Saving..."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:27
+#: templates/admin/connection/class-wkodooconn-connection-view.php:260
+msgid "(Not set)"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:42
+msgid "Odoo ERP Connected Instance"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:43
+msgid "Your WooCommerce store is linked with your remote Odoo ERP system."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:53
+#: templates/admin/connection/class-wkodooconn-connection-view.php:141
+msgid "Odoo Server URL"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:57
+msgid "Open Odoo URL"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:65
+#: templates/admin/connection/class-wkodooconn-connection-view.php:162
+msgid "Database Name"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:72
+#: templates/admin/connection/class-wkodooconn-connection-view.php:183
+msgid "User Login / Email"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:79
+#: templates/admin/connection/class-wkodooconn-connection-view.php:204
+msgid "Password / API Key"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:82
+#: templates/admin/connection/class-wkodooconn-connection-view.php:220
+#: templates/admin/connection/class-wkodooconn-connection-view.php:221
+msgid "Show / Hide"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:89
+msgid "Integration Protocol"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:91
+msgid "Stateless JSON-RPC (/jsonrpc)"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:96
+msgid "Health Status"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:100
+msgid "Active & Verified"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:110
+#: templates/admin/connection/class-wkodooconn-connection-view.php:236
+msgid "Test Connection"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:114
+msgid "Edit Credentials"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:120
+msgid "Delete Connection"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:130
+msgid "Configure Odoo ERP Connection"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:131
+msgid "Enter your Odoo server credentials to link your WooCommerce store."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:153
+msgid "Full domain or IP address of your Odoo ERP server with https:// or http://."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:174
+msgid "Name of your target Odoo PostgreSQL database instance."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:195
+msgid "Email address or username with API access to Odoo."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:213
+msgid "Enter password or API key"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:227
+msgid "User password or Odoo 14+ generated API key."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:240
+#: templates/admin/connection/class-wkodooconn-connection-view.php:271
+msgid "Save Connection"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:244
+#: templates/admin/customers/class-wkodooconn-customers-template.php:173
+#: templates/admin/customers/class-wkodooconn-customers-template.php:279
+#: templates/admin/orders/class-wkodooconn-orders-template.php:164
+#: templates/admin/orders/class-wkodooconn-orders-template.php:270
+#: templates/admin/products/class-wkodooconn-products-template.php:180
+#: templates/admin/products/class-wkodooconn-products-template.php:283
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:191
+msgid "Cancel"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:265
+msgid "Please fill in all connection fields before testing."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:266
+msgid "Testing..."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:268
+msgid "Connection failed. Please check credentials."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:272
+msgid "Failed to save connection."
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:273
+msgid "Are you sure you want to delete the active Odoo connection credentials?"
+msgstr ""
+
+#: templates/admin/connection/class-wkodooconn-connection-view.php:275
+msgid "Failed to delete connection."
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:47
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:359
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:44
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:44
+msgid "Customer"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:48
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:44
+msgid "Email"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:49
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:45
+msgid "Phone"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:50
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:48
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:51
+msgid "Created Via"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:51
+#: templates/admin/monitor/class-wkodooconn-list-unsynced.php:55
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:49
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:52
+msgid "Odoo Status"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:82
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:81
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:83
+msgid "Export/update on Odoo"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:83
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:82
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:84
+msgid "Update from Odoo"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:84
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:85
+msgid "Clear Mapping / Unlink"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:85
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:386
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:151
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:91
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:83
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:147
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:86
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:368
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:80
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:192
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:313
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:436
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:108
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:213
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:222
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:355
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:281
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:418
+msgid "Synced"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:320
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:440
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:229
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:360
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:288
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:422
+msgid "Not Synced"
+msgstr ""
+
+#. translators: %d: Customer user ID.
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:347
+msgid "Customer #%d"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:366
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:349
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:421
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:338
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:403
+msgid "Odoo"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:423
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:340
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:405
+msgid "WooCommerce"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:552
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:456
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:535
+msgid "Filter by creation source"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:554
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:458
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:537
+msgid "All Creation Sources"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:555
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:459
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:538
+msgid "Created from WooCommerce"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:556
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:460
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:539
+msgid "Created from Odoo"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-export-list-table.php:559
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:240
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:463
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:543
+msgid "Filter"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:43
+msgid "Customer Name"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:46
+msgid "Odoo Partner ID"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:86
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:86
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:135
+msgid "Pending Import"
+msgstr ""
+
+#. translators: %d: Existing WooCommerce record ID.
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:135
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:133
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:178
+msgid "Update in WooCommerce (#%d)"
+msgstr ""
+
+#. translators: %d: Existing WooCommerce record ID.
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:138
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:213
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:134
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:210
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:79
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:179
+msgid "Create in WooCommerce"
+msgstr ""
+
+#. translators: %d: WooCommerce customer ID.
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:198
+msgid "Will Update (Email Match #%d)"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:202
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:199
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:223
+msgid "Imported (Pending)"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customer-import-list-table.php:214
+msgid "Delete Selected Customers"
+msgstr ""
+
+#. translators: %d: count of cleared mappings
+#: templates/admin/customers/class-wkodooconn-customers-template.php:67
+msgid "%d customer mapping cleared successfully."
+msgid_plural "%d customer mappings cleared successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count of deleted customers
+#: templates/admin/customers/class-wkodooconn-customers-template.php:76
+msgid "%d customer deleted successfully."
+msgid_plural "%d customers deleted successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:85
+#: templates/admin/orders/class-wkodooconn-orders-template.php:76
+#: templates/admin/products/class-wkodooconn-products-template.php:92
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: connection tab URL
+#: templates/admin/customers/class-wkodooconn-customers-template.php:96
+#: templates/admin/orders/class-wkodooconn-orders-template.php:87
+#: templates/admin/products/class-wkodooconn-products-template.php:103
+msgid "Odoo is not connected yet. Please configure your credentials under the <a href=\"%s\">Connection tab</a> first."
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:109
+#: templates/admin/customers/class-wkodooconn-customers-template.php:139
+#: templates/admin/customers/class-wkodooconn-customers-template.php:176
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+#: templates/admin/orders/class-wkodooconn-orders-template.php:100
+#: templates/admin/orders/class-wkodooconn-orders-template.php:130
+#: templates/admin/orders/class-wkodooconn-orders-template.php:167
+#: templates/admin/products/class-wkodooconn-products-template.php:116
+#: templates/admin/products/class-wkodooconn-products-template.php:146
+#: templates/admin/products/class-wkodooconn-products-template.php:183
+#: assets/js/admin.js:39
+#: src/js/admin/pages/products.js:1069
+msgid "Export"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:115
+#: templates/admin/customers/class-wkodooconn-customers-template.php:227
+#: templates/admin/customers/class-wkodooconn-customers-template.php:282
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+#: templates/admin/orders/class-wkodooconn-orders-template.php:106
+#: templates/admin/orders/class-wkodooconn-orders-template.php:218
+#: templates/admin/orders/class-wkodooconn-orders-template.php:273
+#: templates/admin/products/class-wkodooconn-products-template.php:122
+#: templates/admin/products/class-wkodooconn-products-template.php:228
+#: templates/admin/products/class-wkodooconn-products-template.php:286
+#: assets/js/admin.js:39
+#: src/js/admin/pages/products.js:1074
+msgid "Import"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:127
+msgid "Export WooCommerce Customers to Odoo"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:129
+msgid "Export store registered customers directly to Odoo res.partner in real-time batches with address and contact mapping."
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:152
+msgid "Export Customers"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:154
+#: templates/admin/customers/class-wkodooconn-customers-template.php:260
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:318
+#: templates/admin/orders/class-wkodooconn-orders-template.php:145
+#: templates/admin/orders/class-wkodooconn-orders-template.php:251
+#: templates/admin/products/class-wkodooconn-products-template.php:161
+#: templates/admin/products/class-wkodooconn-products-template.php:264
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:199
+msgid "Close"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:164
+#: templates/admin/orders/class-wkodooconn-orders-template.php:155
+#: templates/admin/products/class-wkodooconn-products-template.php:171
+msgid "Export all"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:166
+msgid "Export all eligible WooCommerce customers into Odoo partner records in batch queue."
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:202
+msgid "Search Customers"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:215
+#: templates/admin/customers/class-wkodooconn-customers-template.php:258
+msgid "Import Customers from Odoo"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:217
+msgid "Pull partner records from Odoo into staging, then create or update them in your WooCommerce customer directory."
+msgstr ""
+
+#. translators: %d: Uncreated count
+#: templates/admin/customers/class-wkodooconn-customers-template.php:242
+msgid "Create all imported customers in WooCommerce (%d)"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:270
+#: templates/admin/orders/class-wkodooconn-orders-template.php:261
+#: templates/admin/products/class-wkodooconn-products-template.php:274
+msgid "Import all"
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:272
+msgid "Import all customer partner records from Odoo into staging table in batch queue."
+msgstr ""
+
+#: templates/admin/customers/class-wkodooconn-customers-template.php:297
+msgid "Search Imported Customers"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:26
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:27
+msgid "My Odoo org"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:32
+msgid "Sync activity could not be loaded. Check database access and reload the dashboard."
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:34
+msgid "Refresh dashboard"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:39
+msgid "Connected accounts"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:47
+msgid "Synced (7 days)"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:53
+msgid "Errors (7 days)"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:59
+msgid "Queued batches"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:61
+msgid "waiting in Action Scheduler"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:72
+msgid "Last 7 days"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:73
+msgid "Recorded sync outcomes by day (site timezone)"
+msgstr ""
+
+#. translators: 1: date, 2: succeeded, 3: failed, 4: skipped
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:81
+msgid "%1$s: %2$d succeeded, %3$d failed, %4$d skipped"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:89
+msgid "Succeeded"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:89
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:112
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:154
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:238
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:87
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:250
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:290
+#: assets/js/admin.js:9
+#: assets/js/admin.js:65
+#: src/js/admin/pages/customers.js:472
+#: src/js/admin/pages/customers.js:773
+#: src/js/admin/pages/orders.js:472
+#: src/js/admin/pages/orders.js:773
+msgid "Failed"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:89
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:116
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:146
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:235
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:245
+msgid "Skipped"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:89
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:212
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:47
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:220
+msgid "Total"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:93
+msgid "Data unavailable"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:103
+msgid "No sync outcomes recorded in the last 7 days."
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:130
+msgid "Odoo accounts"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:132
+msgid "Manage"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:146
+msgid "Not Connected"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:155
+msgid "Quick Shortcuts"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:159
+msgid "Connection Credentials"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:167
+msgid "Products Sync"
+msgstr ""
+
+#: templates/admin/dashboard/class-wkodooconn-dashboard-view.php:171
+#: templates/admin/settings/class-wkodooconn-settings-template.php:257
+msgid "Action Scheduler Queue"
+msgstr ""
+
+#: templates/admin/layout/class-wkodooconn-header-view.php:35
+msgid "Connector Tabs"
+msgstr ""
+
+#: templates/admin/layout/class-wkodooconn-notices-view.php:32
+msgid "Odoo connection deleted successfully."
+msgstr ""
+
+#: templates/admin/layout/class-wkodooconn-notices-view.php:35
+#: templates/admin/settings/class-wkodooconn-settings-template.php:775
+msgid "Settings saved successfully!"
+msgstr ""
+
+#: templates/admin/layout/class-wkodooconn-notices-view.php:38
+msgid "Category mapping cleared successfully."
+msgstr ""
+
+#. translators: %d: count of cleared category mappings
+#: templates/admin/layout/class-wkodooconn-notices-view.php:44
+msgid "%d category mapping(s) cleared successfully."
+msgstr ""
+
+#: templates/admin/layout/class-wkodooconn-notices-view.php:47
+msgid "Category mappings updated successfully."
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:41
+msgid "Time"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:42
+msgid "Entity"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:43
+msgid "Record ID"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:44
+#: templates/admin/monitor/class-wkodooconn-list-unsynced.php:56
+msgid "Action"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:46
+msgid "Message"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:47
+#: templates/admin/monitor/class-wkodooconn-list-unsynced.php:54
+msgid "Details"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+msgid "Stock"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+msgid "Accounting"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+msgid "Queue"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:105
+msgid "Sync"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+msgid "Clear mapping"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+msgid "Automation"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+msgid "Export job"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+msgid "Import job"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:132
+msgid "Create in WooCommerce job"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:146
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:157
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:235
+msgid "Queued"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:146
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:235
+msgid "Running"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:146
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:235
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:72
+#: assets/js/admin.js:7
+#: assets/js/admin.js:19
+#: assets/js/admin.js:29
+#: assets/js/admin.js:39
+#: assets/js/admin.js:63
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:707
+#: src/js/admin/pages/customers.js:874
+#: src/js/admin/pages/orders.js:707
+#: src/js/admin/pages/orders.js:874
+#: src/js/admin/pages/products.js:718
+#: src/js/admin/pages/products.js:888
+msgid "Paused"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:146
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:235
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:83
+#: assets/js/admin.js:7
+#: assets/js/admin.js:17
+#: assets/js/admin.js:29
+#: assets/js/admin.js:37
+#: assets/js/admin.js:63
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:732
+#: src/js/admin/pages/customers.js:1021
+#: src/js/admin/pages/orders.js:732
+#: src/js/admin/pages/orders.js:1020
+#: src/js/admin/pages/products.js:743
+#: src/js/admin/pages/products.js:1035
+msgid "Cancelled"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:146
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:235
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:79
+#: assets/js/admin.js:7
+#: assets/js/admin.js:17
+#: assets/js/admin.js:29
+#: assets/js/admin.js:37
+#: assets/js/admin.js:63
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:721
+#: src/js/admin/pages/customers.js:1030
+#: src/js/admin/pages/orders.js:721
+#: src/js/admin/pages/orders.js:1029
+#: src/js/admin/pages/products.js:732
+#: src/js/admin/pages/products.js:1044
+msgid "Completed"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:146
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:235
+msgid "Info"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:151
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:234
+msgid "Success"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:195
+msgid "View Payload"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:226
+msgid "All Entities"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:230
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:50
+msgid "Categories"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-sync-log.php:233
+msgid "All Statuses"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-unsynced.php:52
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:276
+msgid "Item"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-unsynced.php:53
+msgid "Type"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-unsynced.php:114
+msgid "Not in Odoo"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-list-unsynced.php:127
+msgid "Open Export"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:44
+msgid "Overview"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:45
+msgid "Activity"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:46
+msgid "Logs"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:97
+msgid "Clear All Activity Logs"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:124
+msgid "Live Sync Activity"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:125
+msgid "Updates every 10 seconds. Sync totals count record outcomes; API calls and job transitions appear separately in activity. Refresh the page to update store totals and the full history table."
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:126
+msgid "Refresh Monitor"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:137
+msgid "No active sync job."
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:185
+msgid "Sync performance summary"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:187
+msgid "Sync performance"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:187
+msgid "Recorded sync outcomes and current queue activity."
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:188
+msgid "Refreshes every 10 seconds"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:193
+msgid "Success Rate"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:194
+msgid "Succeeded Syncs"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:195
+msgid "Failed Syncs"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:196
+msgid "Pending Queue Batches"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:209
+msgid "Sync status by record type"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:211
+msgid "Record type"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:214
+msgid "Not synced"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:238
+msgid "Top Failure Reasons"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:243
+msgid "Error Reason"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:244
+msgid "Affected Records"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:263
+msgid "Store Records Not in Odoo Yet"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:264
+msgid "The following records exist in WooCommerce but have not been exported to Odoo eCommerce."
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:300
+msgid "Search Logs"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:311
+msgid "Sync Payload & API Response Details"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:356
+msgid "Connector Log (last 256 KB):"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:363
+msgid "No connector log files available"
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:377
+msgid "Open WooCommerce Logs for database logging and older files."
+msgstr ""
+
+#: templates/admin/monitor/class-wkodooconn-sync-monitor.php:382
+msgid "The selected log file is empty or does not exist."
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:45
+msgid "Date"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-order-export-list-table.php:270
+msgid "View / Edit"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:43
+msgid "Odoo Order #"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:45
+msgid "Total Amount"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:46
+msgid "Odoo Order ID"
+msgstr ""
+
+#. translators: %d: WooCommerce order ID.
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:195
+msgid "Will Update (Order #%d)"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-order-import-list-table.php:211
+msgid "Delete Selected Orders"
+msgstr ""
+
+#. translators: %d: count of deleted orders
+#: templates/admin/orders/class-wkodooconn-orders-template.php:67
+msgid "%d order deleted successfully."
+msgid_plural "%d orders deleted successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:118
+msgid "Export WooCommerce Orders to Odoo"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:120
+msgid "Export your WooCommerce sales orders into Odoo sale.order in real-time batches with automatic partner resolution and line items mapping."
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:143
+msgid "Export Orders"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:157
+msgid "Export all eligible WooCommerce sales orders to Odoo in batch queue."
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:193
+msgid "Search Orders"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:206
+#: templates/admin/orders/class-wkodooconn-orders-template.php:249
+msgid "Import Orders from Odoo"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:208
+msgid "Pull sales orders from Odoo into staging, review details, and create WooCommerce orders with a single click."
+msgstr ""
+
+#. translators: %d: count of imported staging orders
+#: templates/admin/orders/class-wkodooconn-orders-template.php:233
+msgid "Create all imported orders in WooCommerce (%d)"
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:263
+msgid "Import all sales orders from Odoo ERP into staging in batch queue."
+msgstr ""
+
+#: templates/admin/orders/class-wkodooconn-orders-template.php:288
+msgid "Search Imported Orders"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:47
+msgid "Image"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-product-export-list-table.php:49
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:45
+msgid "SKU"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:44
+msgid "Product Name"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:46
+msgid "WooCommerce Status"
+msgstr ""
+
+#. translators: %d: WooCommerce product ID.
+#: templates/admin/products/class-wkodooconn-product-import-list-table.php:219
+msgid "Will Update (SKU Match #%d)"
+msgstr ""
+
+#. translators: %d: count of cleared mappings
+#: templates/admin/products/class-wkodooconn-products-template.php:74
+msgid "%d product mapping cleared successfully."
+msgid_plural "%d product mappings cleared successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count of deleted products
+#: templates/admin/products/class-wkodooconn-products-template.php:83
+msgid "%d product deleted successfully."
+msgid_plural "%d products deleted successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:134
+msgid "Export WooCommerce Products to Odoo"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:136
+msgid "Export your WooCommerce catalog products into Odoo eCommerce in real-time batches with automatic metadata and variant linking."
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:159
+msgid "Export Products"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:173
+msgid "Export all WooCommerce products to Odoo eCommerce in batch queue."
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:203
+msgid "Search Products"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:216
+#: templates/admin/products/class-wkodooconn-products-template.php:262
+msgid "Import Products from Odoo"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:218
+msgid "Import product templates and stock from Odoo eCommerce into staging, then create them in your WooCommerce catalog."
+msgstr ""
+
+#. translators: %d: count of imported products
+#: templates/admin/products/class-wkodooconn-products-template.php:244
+msgid "Create all imported products in WooCommerce (%d)"
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:276
+msgid "Import all published eCommerce products and stock levels from Odoo ERP."
+msgstr ""
+
+#: templates/admin/products/class-wkodooconn-products-template.php:306
+msgid "Search Imported Products"
+msgstr ""
+
+#. translators: %s: WooCommerce payment gateway name.
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:18
+msgid "Odoo eCommerce payment for %s"
+msgstr ""
+
+#. translators: %s: WooCommerce payment gateway name.
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:19
+msgid "— Not mapped —"
+msgstr ""
+
+#. translators: %s: Odoo payment provider ID.
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:21
+msgid "Unavailable provider (#%s) — select again"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:33
+msgid "Payment providers are cached for 15 minutes. Refresh after changing payments in Odoo. Previous journal mappings must be selected again as eCommerce payments."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:38
+msgid "No enabled or test payment providers found. Configure them under Odoo Website > Configuration > Payment Providers, then refresh."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:41
+msgid "Refresh Odoo Payments"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:49
+msgid "Unable to load Odoo payments."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:50
+msgid "Unavailable provider — select again"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:51
+msgid "Odoo payments refreshed."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-payment-mapping-fields.php:52
+msgid "No enabled or test payment providers found in Odoo."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:132
+msgid "General"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:144
+msgid "Payments"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:221
+msgid "General Connector Settings"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:223
+msgid "Configure background queue preferences and developer debugging."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:235
+msgid "Logging & Background Queue"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:236
+msgid "Configure developer logging and monitor background queue schedules."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:243
+msgid "Verbose Debug Logging"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:247
+msgid "Log detailed JSON-RPC requests, XML payloads, and background queue events to WooCommerce Status Logs."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:251
+msgid "View WooCommerce Status Logs"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:260
+msgid "Odoo background synchronization tasks are managed through WooCommerce Action Scheduler."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:264
+msgid "Manage Scheduled Connector Actions"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:277
+#: templates/admin/settings/class-wkodooconn-settings-template.php:774
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:313
+msgid "Product Synchronization Settings"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:315
+msgid "Configure product export options, import defaults, and attributes updated during synchronization."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:327
+msgid "Product Export Settings (WooCommerce → Odoo)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:328
+msgid "Select which product attributes and real-time triggers are exported to Odoo ERP."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:336
+msgid "Export SKU as Default Code"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:340
+msgid "Synchronize WooCommerce SKU to Odoo product default_code for inventory barcode matching."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:345
+msgid "Export Product Description"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:349
+msgid "Export short and full product descriptions to Odoo sales and internal description fields."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:354
+msgid "Export Product Images"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:358
+msgid "Synchronize WooCommerce featured image and media gallery attachments to Odoo."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:363
+msgid "Export Weight & Dimensions"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:367
+msgid "Synchronize physical weight, length, width, and height for delivery order calculation."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:379
+msgid "Product Import Settings (Odoo → WooCommerce)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:380
+msgid "Define default post status and specify which attributes to update on existing products."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:388
+msgid "Default Status for Imported Products"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:392
+msgid "Published (Visible in Store)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:393
+msgid "Draft (Hidden until reviewed)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:394
+msgid "Pending Review"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:395
+msgid "Private"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:397
+msgid "Initial post status assigned to products newly created from Odoo."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:401
+msgid "Import Weight & Dimensions"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:405
+msgid "Synchronize physical weight and dimensions from Odoo to WooCommerce products."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:410
+msgid "Update Existing Products"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:414
+msgid "Update existing WooCommerce products when matched by SKU or Odoo ID."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:419
+#: templates/admin/settings/class-wkodooconn-settings-template.php:422
+msgid "Attributes to Update on Match"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:425
+msgid "Product Title / Name"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:429
+msgid "Product Regular Price & Sale Price"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:433
+msgid "Stock Quantity"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:437
+msgid "Product Short & Full Description"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:441
+msgid "Product SKU / Default Code"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:445
+msgid "Weight & Dimensions"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:449
+msgid "Choose which product fields are updated when an existing WooCommerce product matches an imported Odoo record."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:461
+msgid "Save Product Settings"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:500
+msgid "Quotation (draft)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:501
+msgid "Quotation Sent (sent)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:502
+msgid "Sales Order (sale)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:503
+msgid "Locked / Done (done)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:504
+msgid "Cancelled (cancel)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:512
+msgid "Order Synchronization & Status Mapping"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:514
+msgid "Configure order export behavior, import defaults, and bidirectional order status mapping."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:526
+msgid "Order Export Settings (WooCommerce → Odoo)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:527
+msgid "Configure order export preferences and customer note synchronization."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:536
+msgid "Odoo Pricelist"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:538
+msgid "Automatic (one matching currency)"
+msgstr ""
+
+#. translators: %d: Previously saved Odoo pricelist ID.
+#: templates/admin/settings/class-wkodooconn-settings-template.php:544
+msgid "Saved pricelist #%d (currently unavailable)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:546
+msgid "Lists are cached for 10 minutes. The selected pricelist must use the order currency."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:549
+msgid "Export Customer Notes"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:553
+msgid "Synchronize the customer checkout note to the Odoo sale order note."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:565
+msgid "Order Import Settings (Odoo → WooCommerce)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:566
+msgid "Define default order status and customer provisioning rules for imported orders."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:574
+msgid "Default Status for Imported Orders"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:585
+msgid "Initial WooCommerce order status applied when importing orders from Odoo."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:597
+msgid "Order Status Mapping (WooCommerce ⇄ Odoo)"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:598
+msgid "Map WooCommerce order statuses to corresponding Odoo Sale Order states. This mapping is applied bi-directionally for both order export and import."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:606
+msgid "WooCommerce Order Status"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:607
+msgid "Mapped Odoo Sale Order State"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:608
+msgid "Recommended Mapping Behavior"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:634
+msgid "Sales Order (sale) is recommended so inventory reservations trigger in Odoo."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:636
+msgid "Locked / Done (done) confirms order fulfillment and invoice settlement."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:638
+msgid "Cancelled (cancel) releases stock holds and prevents order dispatch."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:640
+msgid "Quotation (draft) allows review prior to confirming the sale order."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:655
+msgid "Save Order Settings"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:681
+msgid "Payment Methods Mapping"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:683
+msgid "Map WooCommerce gateways to the payment providers configured for your Odoo eCommerce website."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:694
+msgid "WooCommerce Gateways to Odoo eCommerce Payments"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:695
+msgid "Select an enabled Odoo payment provider for each WooCommerce gateway. Test providers are marked."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:704
+msgid "WooCommerce Gateway"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:705
+msgid "Gateway ID"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:706
+msgid "Odoo eCommerce Payment"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:716
+msgid "Active"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:718
+msgid "Disabled"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:735
+msgid "No WooCommerce payment gateways registered."
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:750
+msgid "Save Payment Mapping"
+msgstr ""
+
+#: templates/admin/settings/class-wkodooconn-settings-template.php:776
+msgid "Failed to save settings."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:39
+msgid "Syncing Products..."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:68
+#: assets/js/admin.js:5
+#: assets/js/admin.js:7
+#: assets/js/admin.js:19
+#: assets/js/admin.js:27
+#: assets/js/admin.js:29
+#: assets/js/admin.js:39
+#: assets/js/admin.js:61
+#: assets/js/admin.js:63
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:547
+#: src/js/admin/pages/customers.js:697
+#: src/js/admin/pages/customers.js:908
+#: src/js/admin/pages/orders.js:547
+#: src/js/admin/pages/orders.js:697
+#: src/js/admin/pages/orders.js:910
+#: src/js/admin/pages/products.js:558
+#: src/js/admin/pages/products.js:708
+#: src/js/admin/pages/products.js:922
+msgid "In Progress"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:76
+#: assets/js/admin.js:7
+#: assets/js/admin.js:17
+#: assets/js/admin.js:29
+#: assets/js/admin.js:37
+#: assets/js/admin.js:63
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:718
+#: src/js/admin/pages/customers.js:1027
+#: src/js/admin/pages/orders.js:718
+#: src/js/admin/pages/orders.js:1026
+#: src/js/admin/pages/products.js:729
+#: src/js/admin/pages/products.js:1041
+msgid "Finished with errors"
+msgstr ""
+
+#. translators: 1: Done count, 2: Total count, 3: Synced count, 4: Skipped count, 5: Failed count
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:111
+msgid "%1$d of %2$d processed (%3$d succeeded, %4$d skipped, %5$d failed)"
+msgstr ""
+
+#. translators: 1: Done count, 2: Total count, 3: Synced count, 4: Failed count
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:120
+msgid "%1$d of %2$d processed (%3$d succeeded, %4$d failed)"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:127
+msgid "Initializing..."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:131
+#: assets/js/admin.js:9
+#: assets/js/admin.js:19
+#: assets/js/admin.js:31
+#: assets/js/admin.js:39
+#: assets/js/admin.js:65
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:795
+#: src/js/admin/pages/customers.js:883
+#: src/js/admin/pages/orders.js:795
+#: src/js/admin/pages/orders.js:884
+#: src/js/admin/pages/products.js:806
+#: src/js/admin/pages/products.js:897
+msgid "Paused by user. Click Resume to continue."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:132
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:137
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:160
+#: assets/js/admin.js:9
+#: assets/js/admin.js:17
+#: assets/js/admin.js:31
+#: assets/js/admin.js:37
+#: assets/js/admin.js:39
+#: assets/js/admin.js:65
+#: assets/js/admin.js:71
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:795
+#: src/js/admin/pages/customers.js:797
+#: src/js/admin/pages/customers.js:883
+#: src/js/admin/pages/customers.js:1035
+#: src/js/admin/pages/customers.js:1037
+#: src/js/admin/pages/orders.js:795
+#: src/js/admin/pages/orders.js:797
+#: src/js/admin/pages/orders.js:1034
+#: src/js/admin/pages/orders.js:1036
+#: src/js/admin/pages/products.js:806
+#: src/js/admin/pages/products.js:808
+#: src/js/admin/pages/products.js:897
+#: src/js/admin/pages/products.js:1049
+#: src/js/admin/pages/products.js:1051
+msgid "Status:"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:136
+#: assets/js/admin.js:15
+#: assets/js/admin.js:37
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:966
+#: src/js/admin/pages/customers.js:968
+#: src/js/admin/pages/orders.js:968
+#: src/js/admin/pages/orders.js:970
+#: src/js/admin/pages/products.js:980
+#: src/js/admin/pages/products.js:982
+msgid "Process cancelled by user."
+msgstr ""
+
+#. translators: 1: Synced count, 2: Skipped count, 3: Failed count
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:144
+msgid "Process finished: %1$d succeeded, %2$d skipped, %3$d failed."
+msgstr ""
+
+#. translators: 1: Synced count, 2: Failed count
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:151
+msgid "Process finished: %1$d succeeded, %2$d failed."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:155
+#: assets/js/admin.js:11
+#: assets/js/admin.js:19
+#: assets/js/admin.js:33
+#: assets/js/admin.js:39
+#: assets/js/admin.js:67
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:801
+#: src/js/admin/pages/customers.js:1041
+#: src/js/admin/pages/orders.js:801
+#: src/js/admin/pages/orders.js:1040
+#: src/js/admin/pages/products.js:812
+#: src/js/admin/pages/products.js:1055
+msgid "Result:"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:159
+msgid "Process encountered critical errors and stopped."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:164
+msgid "Processing in background..."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:165
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:171
+#: assets/js/admin.js:5
+#: assets/js/admin.js:13
+#: assets/js/admin.js:19
+#: assets/js/admin.js:27
+#: assets/js/admin.js:35
+#: assets/js/admin.js:39
+#: assets/js/admin.js:61
+#: assets/js/admin.js:69
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:563
+#: src/js/admin/pages/customers.js:804
+#: src/js/admin/pages/customers.js:917
+#: src/js/admin/pages/orders.js:563
+#: src/js/admin/pages/orders.js:804
+#: src/js/admin/pages/orders.js:919
+#: src/js/admin/pages/products.js:574
+#: src/js/admin/pages/products.js:815
+#: src/js/admin/pages/products.js:931
+msgid "Currently Processing:"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:170
+msgid "Preparing sync engine..."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:187
+#: assets/js/admin.js:1
+#: assets/js/admin.js:23
+#: assets/js/admin.js:57
+#: src/js/admin/pages/customers.js:372
+#: src/js/admin/pages/orders.js:372
+#: src/js/admin/pages/products.js:383
+msgid "Resume"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:187
+#: assets/js/admin.js:1
+#: assets/js/admin.js:23
+#: assets/js/admin.js:57
+#: src/js/admin/pages/customers.js:404
+#: src/js/admin/pages/orders.js:404
+#: src/js/admin/pages/products.js:415
+msgid "Pause"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:189
+msgid "Cancel Queue"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:195
+msgid "Retry Failed"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:197
+msgid "Close Panel"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:217
+msgid "Show all logs"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:222
+msgid "Filter queue logs"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:225
+msgid "In Queue"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:227
+msgid "Filter succeeded logs"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:235
+#: assets/js/admin.js:7
+#: assets/js/admin.js:29
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:565
+#: src/js/admin/pages/customers.js:740
+#: src/js/admin/pages/orders.js:565
+#: src/js/admin/pages/orders.js:740
+#: src/js/admin/pages/products.js:576
+#: src/js/admin/pages/products.js:751
+msgid "Exported"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:237
+#: assets/js/admin.js:7
+#: assets/js/admin.js:29
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:565
+#: src/js/admin/pages/customers.js:740
+#: src/js/admin/pages/orders.js:565
+#: src/js/admin/pages/orders.js:740
+#: src/js/admin/pages/products.js:576
+#: src/js/admin/pages/products.js:751
+msgid "Imported"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:242
+msgid "Filter skipped logs"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:247
+msgid "Filter failed logs"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:268
+msgid "Failed Items"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:270
+msgid "The following items failed during processing. Check the exact reason below or use \"Retry Failed\"."
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:277
+msgid "Failure Reason"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:289
+msgid "Failed to sync"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:302
+msgid "Activity Log"
+msgstr ""
+
+#. translators: %d: Count of log events
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:308
+msgid "%d events"
+msgstr ""
+
+#: templates/admin/sync/class-wkodooconn-sync-panel-view.php:327
+#: assets/js/admin.js:1
+#: assets/js/admin.js:23
+#: assets/js/admin.js:57
+#: src/js/admin/pages/customers.js:300
+#: src/js/admin/pages/orders.js:300
+#: src/js/admin/pages/products.js:311
+msgid "No logs found for this filter."
+msgstr ""
+
+#. translators: %s: Plugin Name
+#: webkul-data-sync-for-odoo-and-woocommerce.php:78
+msgid "%s requires WooCommerce to be installed and active."
+msgstr ""
+
+#. translators: %1$s: Number of log events.
+#: assets/js/admin.js:1
+#: assets/js/admin.js:5
+#: assets/js/admin.js:23
+#: assets/js/admin.js:27
+#: assets/js/admin.js:57
+#: assets/js/admin.js:61
+#: src/js/admin/pages/customers.js:307
+#: src/js/admin/pages/customers.js:583
+#: src/js/admin/pages/orders.js:307
+#: src/js/admin/pages/orders.js:583
+#: src/js/admin/pages/products.js:318
+#: src/js/admin/pages/products.js:594
+msgid "%1$s event"
+msgid_plural "%1$s events"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:1
+#: assets/js/admin.js:23
+#: assets/js/admin.js:57
+#: src/js/admin/pages/customers.js:310
+#: src/js/admin/pages/orders.js:310
+#: src/js/admin/pages/products.js:321
+msgid "%1$s of %2$s events"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:3
+#: assets/js/admin.js:9
+#: assets/js/admin.js:25
+#: assets/js/admin.js:31
+#: assets/js/admin.js:59
+#: assets/js/admin.js:65
+#: src/js/admin/pages/customers.js:430
+#: src/js/admin/pages/customers.js:749
+#: src/js/admin/pages/orders.js:430
+#: src/js/admin/pages/orders.js:749
+#: src/js/admin/pages/products.js:441
+#: src/js/admin/pages/products.js:760
+msgid "log-entry log-%1$s"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:5
+#: assets/js/admin.js:27
+#: assets/js/admin.js:61
+#: src/js/admin/pages/customers.js:509
+#: src/js/admin/pages/orders.js:509
+#: src/js/admin/pages/products.js:520
+msgid "%1$s of %2$s processed (%3$s succeeded, %4$s skipped, %5$s failed)"
+msgstr ""
+
+#: assets/js/admin.js:5
+#: assets/js/admin.js:27
+#: assets/js/admin.js:61
+#: src/js/admin/pages/customers.js:561
+#: src/js/admin/pages/orders.js:561
+#: src/js/admin/pages/products.js:572
+msgid "Initializing background sync engine..."
+msgstr ""
+
+#: assets/js/admin.js:5
+#: src/js/admin/pages/orders.js:563
+msgid "Preparing order execution..."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:7
+#: assets/js/admin.js:29
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:588
+#: src/js/admin/pages/orders.js:588
+#: src/js/admin/pages/products.js:599
+msgid "Started: %1$s"
+msgstr ""
+
+#: assets/js/admin.js:7
+#: assets/js/admin.js:29
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:615
+#: src/js/admin/pages/orders.js:615
+#: src/js/admin/pages/products.js:626
+msgid "Failed to start sync."
+msgstr ""
+
+#: assets/js/admin.js:7
+#: assets/js/admin.js:29
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:515
+#: src/js/admin/pages/orders.js:515
+#: src/js/admin/pages/products.js:526
+msgid "A sync task is already in progress."
+msgstr ""
+
+#: assets/js/admin.js:7
+#: src/js/admin/pages/orders.js:661
+msgid "All order batches finished processing successfully."
+msgstr ""
+
+#: assets/js/admin.js:7
+#: src/js/admin/pages/orders.js:663
+msgid "Order sync process was cancelled by user."
+msgstr ""
+
+#: assets/js/admin.js:9
+#: assets/js/admin.js:17
+#: assets/js/admin.js:31
+#: assets/js/admin.js:37
+#: assets/js/admin.js:65
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:797
+#: src/js/admin/pages/customers.js:1035
+#: src/js/admin/pages/orders.js:797
+#: src/js/admin/pages/orders.js:1034
+#: src/js/admin/pages/products.js:808
+#: src/js/admin/pages/products.js:1049
+msgid "Sync process cancelled by user."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:11
+#: assets/js/admin.js:19
+#: assets/js/admin.js:33
+#: assets/js/admin.js:39
+#: assets/js/admin.js:67
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:800
+#: src/js/admin/pages/customers.js:1040
+#: src/js/admin/pages/orders.js:800
+#: src/js/admin/pages/orders.js:1039
+#: src/js/admin/pages/products.js:811
+#: src/js/admin/pages/products.js:1054
+msgid "Process finished: %1$s succeeded, %2$s skipped, %3$s failed."
+msgstr ""
+
+#. translators: 1: Processed record count, 2: Total record count.
+#: assets/js/admin.js:13
+#: assets/js/admin.js:35
+#: assets/js/admin.js:69
+#: src/js/admin/pages/customers.js:804
+#: src/js/admin/pages/orders.js:804
+#: src/js/admin/pages/products.js:815
+msgid "Processing in background: %1$s of %2$s processed."
+msgstr ""
+
+#: assets/js/admin.js:13
+#: assets/js/admin.js:43
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:814
+#: src/js/admin/pages/orders.js:814
+#: src/js/admin/pages/products.js:829
+msgid "all 0.4s ease"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:15
+#: src/js/admin/pages/orders.js:851
+msgid "Create all imported orders in WooCommerce (%1$s)"
+msgstr ""
+
+#: assets/js/admin.js:15
+#: assets/js/admin.js:37
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:943
+#: src/js/admin/pages/orders.js:945
+#: src/js/admin/pages/products.js:957
+msgid "Are you sure you want to cancel the current sync process? Queued items will not be processed."
+msgstr ""
+
+#: assets/js/admin.js:17
+#: assets/js/admin.js:37
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:1024
+#: src/js/admin/pages/orders.js:1023
+#: src/js/admin/pages/products.js:1038
+msgid "Stopped"
+msgstr ""
+
+#: assets/js/admin.js:17
+#: assets/js/admin.js:37
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:1037
+#: src/js/admin/pages/orders.js:1036
+#: src/js/admin/pages/products.js:1051
+msgid "Process stopped due to an error."
+msgstr ""
+
+#: assets/js/admin.js:19
+#: assets/js/admin.js:39
+#: assets/js/admin.js:73
+#: src/js/admin/pages/customers.js:917
+#: src/js/admin/pages/orders.js:919
+#: src/js/admin/pages/products.js:931
+msgid "Resuming batch execution..."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:983
+msgid "Retrying %1$s failed orders..."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:992
+msgid "Retrying Failed Orders..."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: assets/js/admin.js:41
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1068
+#: src/js/admin/pages/orders.js:1067
+#: src/js/admin/pages/products.js:1086
+msgid "A sync process is currently running. Cancel it before closing this panel?"
+msgstr ""
+
+#: assets/js/admin.js:21
+#: assets/js/admin.js:41
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1089
+#: src/js/admin/pages/customers.js:1104
+#: src/js/admin/pages/orders.js:1088
+#: src/js/admin/pages/orders.js:1103
+#: src/js/admin/pages/products.js:1107
+#: src/js/admin/pages/products.js:1122
+msgid "Could not close the sync panel. Please try again."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:1137
+msgid "Exporting WooCommerce orders to Odoo..."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:1145
+msgid "Importing orders from Odoo..."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:1158
+msgid "Creating orders in WooCommerce..."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:1178
+msgid "Exporting selected orders to Odoo..."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:1180
+msgid "Creating selected orders in WooCommerce..."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:21
+#: assets/js/admin.js:43
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1224
+#: src/js/admin/pages/orders.js:1223
+#: src/js/admin/pages/products.js:1245
+msgid "Creating..."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:1244
+msgid "Error creating order."
+msgstr ""
+
+#: assets/js/admin.js:21
+#: src/js/admin/pages/orders.js:1247
+msgid "Unable to create the order. Check your connection and try again."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:23
+#: src/js/admin/pages/orders.js:1264
+msgid "Are you sure you want to delete imported order record \"%1$s\"?"
+msgstr ""
+
+#: assets/js/admin.js:23
+#: src/js/admin/pages/orders.js:1286
+msgid "Imported order deleted."
+msgstr ""
+
+#: assets/js/admin.js:23
+#: src/js/admin/pages/orders.js:1294
+msgid "Failed to delete record."
+msgstr ""
+
+#: assets/js/admin.js:27
+#: src/js/admin/pages/products.js:574
+msgid "Preparing batch execution..."
+msgstr ""
+
+#: assets/js/admin.js:29
+#: src/js/admin/pages/products.js:672
+msgid "All batches finished processing successfully."
+msgstr ""
+
+#: assets/js/admin.js:29
+#: src/js/admin/pages/products.js:674
+msgid "Sync process was cancelled by user."
+msgstr ""
+
+#: assets/js/admin.js:31
+#: src/js/admin/pages/products.js:483
+#: src/js/admin/pages/products.js:784
+msgid "Operation failed"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:37
+#: src/js/admin/pages/products.js:865
+msgid "Create all imported products in WooCommerce (%1$s)"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:995
+msgid "Retrying %1$s failed items..."
+msgstr ""
+
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:1004
+msgid "Retrying Failed Products..."
+msgstr ""
+
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:1158
+msgid "Exporting WooCommerce products to Odoo eCommerce..."
+msgstr ""
+
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:1168
+msgid "Importing products from Odoo eCommerce..."
+msgstr ""
+
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:1181
+msgid "Creating products in WooCommerce catalog..."
+msgstr ""
+
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:1201
+msgid "Exporting selected products to Odoo eCommerce..."
+msgstr ""
+
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:1203
+msgid "Creating selected products in WooCommerce catalog..."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:41
+#: src/js/admin/pages/products.js:1242
+msgid "Product #%1$s"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:45
+#: assets/js/admin.js:49
+#: assets/js/admin.js:53
+#: assets/js/admin.js:57
+#: assets/js/admin.js:79
+#: assets/js/admin.js:83
+#: src/js/admin/pages/customers.js:1337
+#: src/js/admin/pages/customers.js:1388
+#: src/js/admin/pages/products.js:1272
+#: src/js/admin/pages/products.js:1325
+#: src/js/admin/pages/products.js:1381
+#: src/js/admin/pages/products.js:1431
+msgid "Network error: %1$s"
+msgstr ""
+
+#: assets/js/admin.js:45
+#: src/js/admin/pages/products.js:1286
+msgid "this product"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:47
+#: src/js/admin/pages/products.js:1289
+msgid "Are you sure you want to delete \"%1$s\"? This will permanently delete the WooCommerce product."
+msgstr ""
+
+#: assets/js/admin.js:47
+#: src/js/admin/pages/products.js:1313
+msgid "Product deleted."
+msgstr ""
+
+#: assets/js/admin.js:47
+#: src/js/admin/pages/products.js:1318
+msgid "Failed to delete product."
+msgstr ""
+
+#: assets/js/admin.js:49
+#: src/js/admin/pages/products.js:1339
+msgid "this item"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:51
+#: src/js/admin/pages/products.js:1342
+msgid "Are you sure you want to delete \"%1$s\" from imported products?"
+msgstr ""
+
+#: assets/js/admin.js:51
+#: src/js/admin/pages/products.js:1374
+msgid "Failed to delete imported product."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:55
+#: assets/js/admin.js:77
+#: src/js/admin/pages/customers.js:1301
+#: src/js/admin/pages/products.js:1395
+msgid "Are you sure you want to clear the Odoo mapping for \"%1$s\"?"
+msgstr ""
+
+#: assets/js/admin.js:55
+#: assets/js/admin.js:77
+#: src/js/admin/pages/customers.js:1322
+#: src/js/admin/pages/products.js:1416
+msgid "Mapping cleared successfully."
+msgstr ""
+
+#: assets/js/admin.js:55
+#: assets/js/admin.js:77
+#: src/js/admin/pages/customers.js:1330
+#: src/js/admin/pages/products.js:1424
+msgid "Failed to clear mapping."
+msgstr ""
+
+#: assets/js/admin.js:61
+#: src/js/admin/pages/customers.js:563
+msgid "Preparing customer execution..."
+msgstr ""
+
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:661
+msgid "All customer batches finished processing successfully."
+msgstr ""
+
+#: assets/js/admin.js:63
+#: src/js/admin/pages/customers.js:663
+msgid "Customer sync process was cancelled by user."
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:71
+#: src/js/admin/pages/customers.js:851
+msgid "Create all imported customers in WooCommerce (%1$s)"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:981
+msgid "Retrying %1$s failed customers..."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:990
+msgid "Retrying Failed Customers..."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1138
+msgid "Exporting WooCommerce customers to Odoo..."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1146
+msgid "Importing customers from Odoo..."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1159
+msgid "Creating customers in WooCommerce..."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1179
+msgid "Exporting selected customers to Odoo..."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1181
+msgid "Creating selected customers in WooCommerce..."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1245
+msgid "Error creating customer."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1248
+msgid "Unable to create the customer. Check your connection and try again."
+msgstr ""
+
+#: assets/js/admin.js:75
+#: src/js/admin/pages/customers.js:1262
+msgid "Are you sure you want to delete this imported customer?"
+msgstr ""
+
+#: assets/js/admin.js:79
+#: src/js/admin/pages/customers.js:1349
+msgid "this customer"
+msgstr ""
+
+#. translators: Numbered placeholders contain the values described in the message.
+#: assets/js/admin.js:81
+#: src/js/admin/pages/customers.js:1352
+msgid "Are you sure you want to permanently delete \"%1$s\" from WooCommerce?"
+msgstr ""
+
+#: assets/js/admin.js:81
+#: src/js/admin/pages/customers.js:1376
+msgid "Customer deleted."
+msgstr ""
+
+#: assets/js/admin.js:81
+#: src/js/admin/pages/customers.js:1381
+msgid "Failed to delete customer."
+msgstr ""
+
+#: assets/js/admin.js:83
+#: src/js/admin/pages/monitor-activity.js:40
+msgid "Are you sure you want to delete this log entry?"
+msgstr ""
+
+#: assets/js/admin.js:83
+#: src/js/admin/pages/monitor-activity.js:61
+msgid "Unable to delete log."
+msgstr ""
+
+#: assets/js/admin.js:83
+#: src/js/admin/pages/monitor-activity.js:79
+msgid "Are you sure you want to permanently clear all activity logs?"
+msgstr ""
+
+#: assets/js/admin.js:83
+#: src/js/admin/pages/monitor-activity.js:96
+msgid "Unable to clear logs."
+msgstr ""

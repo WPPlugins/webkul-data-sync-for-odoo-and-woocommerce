@@ -1,0 +1,58 @@
+/**
+ * Settings Page Styles
+ *
+ * @package Webkul_Data_Sync_For_Odoo_And_WooCommerce
+ */
+
+@use '../base/variables' as *;
+
+.wkodooconn-tab-settings .wkodooconn-products-header-card {
+	margin-bottom: 16px;
+}
+
+.wkodooconn-tab-settings #wkodooconn-settings-form + .wkodooconn-card {
+	margin-top: 16px;
+}
+
+.wkodooconn-wrap {
+	margin-top: $spacing-lg;
+
+	.wkodooconn-container {
+		max-width: $max-container-width;
+		margin-top: $spacing-md;
+	}
+
+	.wkodooconn-card {
+		background: $color-card-bg;
+		border: 1px solid $color-border;
+		box-shadow: $card-shadow;
+		padding: 22px 24px;
+		margin-bottom: $spacing-lg;
+		border-radius: $card-border-radius;
+
+		h2,
+		h3 {
+			margin-top: 0;
+			color: $color-text;
+		}
+
+		.required {
+			color: $color-required;
+		}
+	}
+
+
+}
+
+.wkodooconn-product-mapping-notice {
+	margin-top: 16px;
+	padding: 12px 16px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+}

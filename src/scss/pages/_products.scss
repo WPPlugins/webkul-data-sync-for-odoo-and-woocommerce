@@ -1,0 +1,1157 @@
+/**
+ * Products Section Styles (Export & Import)
+ *
+ * @package Webkul_Data_Sync_For_Odoo_And_WooCommerce
+ */
+
+@use '../base/variables' as *;
+
+.wkodooconn-tab-products,
+.wkodooconn-tab-customers,
+.wkodooconn-tab-orders {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+/* ==========================================================================
+   Subtabs Navigation: Export | Import
+   ========================================================================== */
+.wkodooconn-subsubsub {
+	float: none !important;
+	display: block !important;
+	margin: 0 0 16px 0 !important;
+	padding: 0 !important;
+	list-style: none !important;
+	font-size: 13.5px !important;
+	line-height: 1.5 !important;
+	color: #94a3b8 !important;
+
+	li {
+		display: inline-block !important;
+		margin: 0 !important;
+		padding: 0 !important;
+		color: #94a3b8 !important;
+		white-space: nowrap !important;
+
+		a {
+			display: inline-block !important;
+			text-decoration: none !important;
+			color: #64748b !important;
+			font-size: 13.5px !important;
+			font-weight: 500 !important;
+			padding: 0 3px !important;
+			transition: color 0.15s ease-in-out !important;
+
+			&:hover {
+				color: #0f172a !important;
+				text-decoration: underline !important;
+			}
+
+			&.current {
+				color: #0f172a !important;
+				font-weight: 700 !important;
+				border: none !important;
+				background: none !important;
+				text-decoration: none !important;
+			}
+		}
+	}
+}
+
+/* ==========================================================================
+   Header Action Cards
+   ========================================================================== */
+.wkodooconn-products-header-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	padding: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 16px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+
+	.wkodooconn-header-info {
+		flex: 1 1 300px;
+
+		h2 {
+			font-size: 18px;
+			font-weight: 700;
+			color: #0f172a;
+			margin: 0 0 6px 0;
+			display: flex;
+			align-items: center;
+			gap: 8px;
+
+			.dashicons {
+				color: #0284c7;
+				font-size: 22px;
+				width: 22px;
+				height: 22px;
+			}
+		}
+
+		p {
+			margin: 0;
+			color: #64748b;
+			font-size: 13px;
+			line-height: 1.5;
+		}
+	}
+
+	.wkodooconn-header-actions-group {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 10px;
+
+		.button {
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+			height: 36px;
+			padding: 0 16px;
+			font-size: 13px;
+			font-weight: 600;
+			border-radius: 6px;
+
+			.dashicons {
+				font-size: 18px;
+				width: 18px;
+				height: 18px;
+			}
+		}
+
+		.wkodooconn-btn-success {
+			background: #16a34a !important;
+			border-color: #16a34a !important;
+			color: #ffffff !important;
+
+			&:hover,
+			&:focus {
+				background: #15803d !important;
+				border-color: #15803d !important;
+			}
+		}
+	}
+}
+
+/* ==========================================================================
+   Real-Time Sync Monitoring Panel
+   ========================================================================== */
+.wkodooconn-sync-panel {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px;
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+	margin-bottom: 20px;
+	animation: wkodooconn-fade-in 0.25s ease-out;
+
+	.wkodooconn-sync-panel-header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 12px;
+		margin-bottom: 16px;
+		padding-bottom: 14px;
+		border-bottom: 1px solid #f1f5f9;
+
+		.wkodooconn-sync-panel-title-area {
+			display: flex;
+			align-items: center;
+			gap: 10px;
+
+			.wkodooconn-sync-panel-spinner {
+				font-size: 20px;
+				width: 20px;
+				height: 20px;
+				color: #0284c7;
+				animation: wkodooconn-spin 1.8s infinite linear;
+
+				&.is-paused {
+					animation: none !important;
+					color: #f59e0b;
+				}
+
+				&.is-completed {
+					animation: none !important;
+					color: #16a34a;
+				}
+
+				&.is-failed {
+					animation: none !important;
+					color: #dc2626;
+				}
+			}
+
+			.wkodooconn-sync-panel-title {
+				margin: 0;
+				font-size: 16px;
+				font-weight: 700;
+				color: #0f172a;
+			}
+		}
+
+		.wkodooconn-sync-panel-actions {
+			display: flex;
+			align-items: center;
+			gap: 8px;
+			flex-wrap: wrap;
+
+			.wkodooconn-sync-btn {
+				display: inline-flex;
+				align-items: center;
+				gap: 4px;
+				font-size: 12px;
+				font-weight: 600;
+				height: 30px;
+				line-height: 28px;
+				padding: 0 12px;
+				border-radius: 5px;
+				cursor: pointer;
+
+				&.is-hidden {
+					display: none !important;
+				}
+
+				.dashicons {
+					font-size: 15px;
+					width: 15px;
+					height: 15px;
+					line-height: 15px;
+				}
+
+				&--toggle-pause {
+					background: #f8fafc !important;
+					color: #334155 !important;
+					border-color: #cbd5e1 !important;
+
+					&:hover {
+						background: #e2e8f0 !important;
+						color: #0f172a !important;
+					}
+
+					&.is-paused {
+						background: #0284c7 !important;
+						color: #ffffff !important;
+						border-color: #0284c7 !important;
+
+						&:hover {
+							background: #0369a1 !important;
+						}
+					}
+				}
+
+				&--cancel {
+					background: #fef2f2 !important;
+					color: #dc2626 !important;
+					border-color: #fecaca !important;
+
+					&:hover {
+						background: #fee2e2 !important;
+						color: #b91c1c !important;
+						border-color: #fca5a5 !important;
+					}
+				}
+
+				&--resume {
+					background: #0284c7 !important;
+					color: #ffffff !important;
+					border-color: #0284c7 !important;
+
+					&:hover {
+						background: #0369a1 !important;
+					}
+				}
+
+				&--retry {
+					background: #f59e0b !important;
+					color: #ffffff !important;
+					border-color: #d97706 !important;
+
+					&:hover {
+						background: #d97706 !important;
+					}
+				}
+
+				&--close {
+					color: #64748b !important;
+					border-color: #cbd5e1 !important;
+
+					&:hover {
+						color: #0f172a !important;
+						background: #f1f5f9 !important;
+					}
+				}
+			}
+		}
+	}
+
+	.wkodooconn-sync-progress-bar-container {
+		margin-bottom: 16px;
+
+		.wkodooconn-sync-progress-bar-bg {
+			width: 100%;
+			height: 10px;
+			background: #e2e8f0;
+			border-radius: 5px;
+			overflow: hidden;
+
+			.wkodooconn-sync-progress-bar-fill {
+				height: 100%;
+				width: 0%;
+				background: linear-gradient(90deg, #0284c7, #38bdf8);
+				border-radius: 5px;
+				transition: width 0.3s ease;
+
+				&.is-completed {
+					background: #16a34a;
+				}
+
+				&.is-paused {
+					background: #f59e0b;
+				}
+			}
+		}
+
+		.wkodooconn-sync-progress-stats {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			margin-top: 6px;
+			font-size: 12px;
+			color: #64748b;
+			font-weight: 500;
+
+			#wkodooconn-sync-progress-percent {
+				font-weight: 700;
+				color: #0f172a;
+			}
+		}
+	}
+
+	/* Metrics Grid: Total, In Queue, Synced, Skipped, Failed */
+	.wkodooconn-sync-metrics-grid {
+		display: grid !important;
+		grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+		gap: 12px;
+		margin-bottom: 16px;
+		width: 100%;
+		box-sizing: border-box;
+
+		.wkodooconn-sync-metric-card {
+			position: relative;
+			background: #f8fafc;
+			border: 1px solid #e2e8f0;
+			border-radius: 8px;
+			padding: 12px 10px;
+			min-width: 0;
+			text-align: center;
+			cursor: pointer;
+			user-select: none;
+			transition: all 0.2s ease;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			box-sizing: border-box;
+
+			&:hover {
+				border-color: #94a3b8;
+				transform: translateY(-1px);
+				box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+				.wkodooconn-metric-select-dot {
+					border-color: #94a3b8;
+				}
+			}
+
+			/* Selected indicator dot: circular dot in top-right corner */
+			.wkodooconn-metric-select-dot {
+				position: absolute;
+				top: 8px;
+				right: 8px;
+				width: 13px;
+				height: 13px;
+				border-radius: 50%;
+				border: 1.5px solid #cbd5e1;
+				background: #ffffff;
+				box-sizing: border-box;
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				transition: all 0.2s ease;
+
+				&::after {
+					content: '';
+					display: block;
+					width: 5px;
+					height: 5px;
+					border-radius: 50%;
+					background: transparent;
+					transform: scale(0);
+					transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+				}
+			}
+
+			&.is-active {
+				box-shadow: 0 0 0 2px #475569;
+				border-color: #475569;
+				background: #f1f5f9;
+
+				.wkodooconn-metric-select-dot {
+					border-color: #475569;
+					background: #ffffff;
+
+					&::after {
+						background: #475569;
+						transform: scale(1);
+					}
+				}
+			}
+
+			.wkodooconn-sync-metric-num {
+				font-size: 20px;
+				font-weight: 700;
+				color: #0f172a;
+				line-height: 1.2;
+			}
+
+			.wkodooconn-sync-metric-label {
+				font-size: 11px;
+				font-weight: 600;
+				color: #64748b;
+				text-transform: uppercase;
+				letter-spacing: 0.5px;
+				margin-top: 4px;
+				white-space: nowrap;
+				overflow: hidden;
+				text-overflow: ellipsis;
+				max-width: 100%;
+			}
+
+			&--queue {
+				background: #f0f9ff;
+				border-color: #bae6fd;
+
+				.wkodooconn-sync-metric-num {
+					color: #0284c7;
+				}
+
+				&:hover {
+					border-color: #38bdf8;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #38bdf8;
+					}
+				}
+
+				&.is-active {
+					box-shadow: 0 0 0 2px #0284c7;
+					border-color: #0284c7;
+					background: #e0f2fe;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #0284c7;
+						background: #ffffff;
+
+						&::after {
+							background: #0284c7;
+							transform: scale(1);
+						}
+					}
+				}
+			}
+
+			&--success {
+				background: #f0fdf4;
+				border-color: #bbf7d0;
+
+				.wkodooconn-sync-metric-num {
+					color: #16a34a;
+				}
+
+				&:hover {
+					border-color: #4ade80;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #4ade80;
+					}
+				}
+
+				&.is-active {
+					box-shadow: 0 0 0 2px #16a34a;
+					border-color: #16a34a;
+					background: #dcfce7;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #16a34a;
+						background: #ffffff;
+
+						&::after {
+							background: #16a34a;
+							transform: scale(1);
+						}
+					}
+				}
+			}
+
+			&--skipped {
+				background: #fffbeb;
+				border-color: #fde68a;
+
+				.wkodooconn-sync-metric-num {
+					color: #d97706;
+				}
+
+				&:hover {
+					border-color: #fbbf24;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #fbbf24;
+					}
+				}
+
+				&.is-active {
+					box-shadow: 0 0 0 2px #d97706;
+					border-color: #d97706;
+					background: #fef3c7;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #d97706;
+						background: #ffffff;
+
+						&::after {
+							background: #d97706;
+							transform: scale(1);
+						}
+					}
+				}
+			}
+
+			&--danger {
+				background: #fef2f2;
+				border-color: #fecaca;
+
+				.wkodooconn-sync-metric-num {
+					color: #dc2626;
+				}
+
+				&:hover {
+					border-color: #f87171;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #f87171;
+					}
+				}
+
+				&.is-active {
+					box-shadow: 0 0 0 2px #dc2626;
+					border-color: #dc2626;
+					background: #fee2e2;
+
+					.wkodooconn-metric-select-dot {
+						border-color: #dc2626;
+						background: #ffffff;
+
+						&::after {
+							background: #dc2626;
+							transform: scale(1);
+						}
+					}
+				}
+			}
+		}
+	}
+
+	/* Currently Processing / Status Active Callout */
+	.wkodooconn-sync-active-box {
+		background: #f0f9ff;
+		border: 1px solid #bae6fd;
+		border-radius: 6px;
+		padding: 10px 14px;
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		margin-bottom: 16px;
+		font-size: 13px;
+		transition: all 0.2s ease;
+
+		.dashicons {
+			font-size: 18px;
+			width: 18px;
+			height: 18px;
+			line-height: 18px;
+		}
+
+		.wkodooconn-spin-icon {
+			font-size: 18px;
+			width: 18px;
+			height: 18px;
+			color: #0284c7;
+			animation: wkodooconn-spin 1.5s infinite linear;
+		}
+
+		&.is-running {
+			background: #f0f9ff;
+			border-color: #bae6fd;
+
+			.wkodooconn-sync-active-label {
+				color: #0369a1;
+			}
+		}
+
+		&.is-paused {
+			background: #fffbeb;
+			border-color: #fde68a;
+
+			.dashicons {
+				color: #d97706;
+				animation: none !important;
+			}
+
+			.wkodooconn-sync-active-label {
+				color: #b45309;
+			}
+		}
+
+		&.is-completed {
+			background: #f0fdf4;
+			border-color: #bbf7d0;
+
+			.dashicons {
+				color: #16a34a;
+				animation: none !important;
+			}
+
+			.wkodooconn-sync-active-label {
+				color: #15803d;
+			}
+		}
+
+		&.has-errors,
+		&.is-failed,
+		&.is-cancelled {
+			background: #fef2f2;
+			border-color: #fecaca;
+
+			.dashicons {
+				color: #dc2626;
+				animation: none !important;
+			}
+
+			.wkodooconn-sync-active-label {
+				color: #b91c1c;
+			}
+		}
+
+		.wkodooconn-sync-active-content {
+			display: flex;
+			align-items: center;
+			gap: 6px;
+			flex-wrap: wrap;
+
+			.wkodooconn-sync-active-label {
+				font-weight: 600;
+			}
+
+			strong {
+				color: #0f172a;
+			}
+		}
+	}
+
+	/* Failed Items Table Box */
+	.wkodooconn-sync-failed-box {
+		background: #fff;
+		border: 1px solid #fecaca;
+		border-radius: 8px;
+		padding: 14px 16px;
+		margin-bottom: 16px;
+
+		.wkodooconn-sync-failed-head {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			flex-wrap: wrap;
+			gap: 8px;
+			margin-bottom: 10px;
+
+			.wkodooconn-sync-failed-title {
+				font-size: 13px;
+				font-weight: 700;
+				color: #991b1b;
+				display: flex;
+				align-items: center;
+				gap: 6px;
+
+				.dashicons {
+					color: #dc2626;
+				}
+			}
+
+			.wkodooconn-sync-failed-sub {
+				font-size: 12px;
+				color: #64748b;
+			}
+		}
+
+		.wkodooconn-sync-failed-table-wrap {
+			max-height: 180px;
+			overflow-y: auto;
+			border: 1px solid #fee2e2;
+			border-radius: 6px;
+
+			.wkodooconn-sync-failed-table {
+				width: 100%;
+				border-collapse: collapse;
+				font-size: 12px;
+
+				th {
+					background: #fef2f2;
+					color: #991b1b;
+					padding: 8px 10px;
+					text-align: left;
+					font-weight: 600;
+					border-bottom: 1px solid #fee2e2;
+				}
+
+				td {
+					padding: 8px 10px;
+					border-bottom: 1px solid #f8fafc;
+					vertical-align: top;
+
+					&.reason-cell {
+						color: #b91c1c;
+						font-family: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+						font-size: 11.5px;
+					}
+				}
+
+				tr:last-child td {
+					border-bottom: none;
+				}
+			}
+		}
+	}
+
+	/* Activity Log Stream */
+	.wkodooconn-sync-log-container {
+		border: 1px solid #e2e8f0;
+		border-radius: 6px;
+		overflow: hidden;
+
+		.wkodooconn-sync-log-head {
+			background: #f8fafc;
+			padding: 8px 12px;
+			font-size: 12px;
+			font-weight: 600;
+			color: #475569;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			border-bottom: 1px solid #e2e8f0;
+
+			.wkodooconn-sync-log-counter {
+				font-size: 11px;
+				color: #64748b;
+				font-weight: normal;
+			}
+		}
+
+		.wkodooconn-sync-log-stream {
+			background: #0f172a;
+			color: #e2e8f0;
+			padding: 10px 12px;
+			font-family: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+			font-size: 11.5px;
+			line-height: 1.6;
+			max-height: 130px;
+			overflow-y: auto;
+
+			.log-entry {
+				display: flex;
+				align-items: baseline;
+				gap: 6px;
+				margin-bottom: 3px;
+
+				.log-time {
+					color: #64748b;
+					font-size: 10.5px;
+				}
+
+				&.log-success {
+					color: #4ade80;
+				}
+
+				&.log-skipped {
+					color: #fbbf24;
+				}
+
+				&.log-failed {
+					color: #f87171;
+				}
+
+				&.log-info {
+					color: #38bdf8;
+				}
+
+				&.log-warn {
+					color: #fde047;
+				}
+			}
+
+			.wkodooconn-sync-log-empty {
+				padding: 16px 12px;
+				text-align: center;
+				color: #94a3b8;
+				font-size: 12px;
+				font-style: italic;
+			}
+		}
+	}
+}
+
+/* Status Badges */
+.wkodooconn-sync-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+
+	&--running {
+		background: #dbeafe;
+		color: #1d4ed8;
+		border: 1px solid #bfdbfe;
+	}
+
+	&--paused {
+		background: #fef3c7;
+		color: #b45309;
+		border: 1px solid #fde68a;
+	}
+
+	&--completed {
+		background: #dcfce7;
+		color: #15803d;
+		border: 1px solid #bbf7d0;
+	}
+
+	&--danger {
+		background: #fee2e2;
+		color: #b91c1c;
+		border: 1px solid #fecaca;
+	}
+}
+
+@keyframes wkodooconn-spin {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+@keyframes wkodooconn-fade-in {
+	from {
+		opacity: 0;
+		transform: translateY(-4px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* ==========================================================================
+   Popup Modals
+   ========================================================================== */
+.wkodooconn-modal-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(15, 23, 42, 0.55);
+	backdrop-filter: blur(2px);
+	z-index: 100050;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+
+	&.active {
+		display: flex;
+	}
+
+	.wkodooconn-modal-dialog {
+		background: #ffffff;
+		border-radius: 10px;
+		box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+		width: 100%;
+		max-width: 540px;
+		max-height: 90vh;
+		display: flex;
+		flex-direction: column;
+		overflow: hidden;
+		animation: wkodooconn-modal-in 0.2s ease-out;
+
+		.wkodooconn-modal-header {
+			padding: 16px 20px;
+			border-bottom: 1px solid #e2e8f0;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			background: #f8fafc;
+
+			h3 {
+				margin: 0;
+				font-size: 16px;
+				font-weight: 700;
+				color: #0f172a;
+				display: flex;
+				align-items: center;
+				gap: 8px;
+
+				.dashicons {
+					color: #0284c7;
+				}
+			}
+
+			.wkodooconn-modal-close {
+				background: transparent;
+				border: none;
+				cursor: pointer;
+				color: #64748b;
+				padding: 4px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				border-radius: 4px;
+
+				&:hover {
+					color: #0f172a;
+					background: #e2e8f0;
+				}
+			}
+		}
+
+		.wkodooconn-modal-body {
+			padding: 20px;
+			overflow-y: auto;
+			display: flex;
+			flex-direction: column;
+			gap: 12px;
+
+			.wkodooconn-modal-options-list {
+				display: flex;
+				flex-direction: column;
+				gap: 10px;
+			}
+
+			.wkodooconn-modal-option {
+				border: 1px solid #e2e8f0;
+				border-radius: 8px;
+				padding: 12px 14px;
+				background: #ffffff;
+				transition: border-color 0.15s ease, background 0.15s ease;
+				cursor: pointer;
+
+				&.selected {
+					border-color: #0284c7;
+					background: #f0f9ff;
+				}
+
+				&.disabled {
+					cursor: not-allowed;
+					background: #f8fafc;
+					border-color: #e2e8f0;
+					opacity: 0.85;
+				}
+
+				.wkodooconn-option-head {
+					display: flex;
+					align-items: center;
+					gap: 10px;
+
+					input[type="radio"] {
+						margin: 0;
+					}
+
+					.wkodooconn-option-title {
+						font-size: 14px;
+						font-weight: 600;
+						color: #0f172a;
+						display: flex;
+						align-items: center;
+						gap: 6px;
+					}
+				}
+
+				.wkodooconn-option-desc {
+					margin: 4px 0 0 26px;
+					font-size: 12px;
+					color: #64748b;
+					line-height: 1.4;
+				}
+
+				.wkodooconn-option-inputs {
+					margin: 10px 0 0 26px;
+				}
+			}
+		}
+
+		.wkodooconn-modal-footer {
+			padding: 14px 20px;
+			border-top: 1px solid #e2e8f0;
+			background: #f8fafc;
+			display: flex;
+			align-items: center;
+			justify-content: flex-end;
+			gap: 10px;
+
+			.button {
+				display: inline-flex;
+				align-items: center;
+				gap: 6px;
+				height: 36px;
+				padding: 0 16px;
+				font-size: 13px;
+				font-weight: 600;
+				border-radius: 6px;
+			}
+		}
+	}
+}
+
+@keyframes wkodooconn-modal-in {
+	from {
+		opacity: 0;
+		transform: scale(0.97);
+	}
+	to {
+		opacity: 1;
+		transform: scale(1);
+	}
+}
+
+/* ==========================================================================
+   Badges & Highlight Classes
+   ========================================================================== */
+
+.wkodooconn-badge-pro-tag {
+	display: inline-block;
+	background: #ede9fe;
+	color: #6b21a8;
+	border: 1px solid #ddd6fe;
+	font-size: 10px;
+	font-weight: 700;
+	padding: 1px 6px;
+	border-radius: 4px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	margin-left: 6px;
+}
+
+.wkodooconn-wrap .is-pro-disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+}
+
+.wkodooconn-stock-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 600;
+
+	&.in-stock {
+		background: #ecfdf5;
+		color: #065f46;
+		border: 1px solid #a7f3d0;
+	}
+
+	&.out-of-stock {
+		background: #fef2f2;
+		color: #991b1b;
+		border: 1px solid #fecaca;
+	}
+}
+
+/* ==========================================================================
+   Import / Export Switcher Toggle Column (Disabled State)
+   ========================================================================== */
+
+
+/* ==========================================================================
+   Mobile Responsive Rules
+   ========================================================================== */
+@media screen and (min-width: 641px) {
+	.wkodooconn-sync-panel {
+		.wkodooconn-sync-metrics-grid {
+			grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+		}
+	}
+}
+
+@media screen and (max-width: 782px) {
+	.wkodooconn-products-header-card {
+		flex-direction: column;
+		align-items: stretch;
+
+		.wkodooconn-header-actions-group {
+			width: 100%;
+			justify-content: stretch;
+
+			.button {
+				width: 100%;
+				justify-content: center;
+			}
+		}
+	}
+
+	.wkodooconn-sync-panel {
+		.wkodooconn-sync-panel-header {
+			flex-direction: column;
+			align-items: flex-start;
+
+			.wkodooconn-sync-panel-actions {
+				width: 100%;
+				justify-content: flex-start;
+			}
+		}
+	}
+
+	.wkodooconn-modal-overlay {
+		padding: 10px;
+
+		.wkodooconn-modal-dialog {
+			max-width: 100%;
+		}
+	}
+}
+
+@media screen and (max-width: 640px) {
+	.wkodooconn-sync-panel {
+		.wkodooconn-sync-metrics-grid {
+			grid-template-columns: repeat(2, 1fr) !important;
+		}
+	}
+}
+
+@media screen and (max-width: 420px) {
+	.wkodooconn-sync-panel {
+		.wkodooconn-sync-metrics-grid {
+			grid-template-columns: 1fr !important;
+		}
+	}
+}

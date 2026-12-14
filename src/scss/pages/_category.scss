@@ -1,0 +1,696 @@
+/**
+ * Category Tab Stylesheet
+ *
+ * Styles for dynamic category mapping rows,
+ * WordPress List Table integration, and Pro features card.
+ *
+ * @package Webkul_Data_Sync_For_Odoo_And_WooCommerce
+ */
+
+@use '../base/variables' as *;
+
+/* ==========================================================================
+   Category Mapping Section (Interactive Row Addition)
+   ========================================================================== */
+.wkodooconn-category-mapping-section {
+	padding: 20px 24px;
+	margin-bottom: 24px;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+
+	@media (max-width: 782px) {
+		padding: 16px 14px;
+	}
+}
+
+.wkodooconn-mapping-section-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+
+	@media (max-width: 782px) {
+		flex-direction: column;
+		align-items: stretch;
+
+		.wkodooconn-mapping-header-actions {
+			width: 100%;
+			display: flex;
+			gap: 8px;
+
+			.wkodooconn-btn-map-category {
+				flex: 1;
+				justify-content: center !important;
+			}
+
+			.wkodooconn-btn-refresh {
+				width: 34px !important;
+				min-width: 34px !important;
+				max-width: 34px !important;
+				flex-shrink: 0;
+			}
+		}
+	}
+}
+
+.wkodooconn-mapping-title-group {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex: 1;
+	min-width: 260px;
+
+	.wkodooconn-mapping-icon {
+		font-size: 22px;
+		width: 22px;
+		height: 22px;
+		line-height: 22px;
+		color: #0284c7;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		flex-shrink: 0;
+		margin: 0;
+	}
+
+	.wkodooconn-mapping-title {
+		font-size: 16px;
+		font-weight: 700;
+		color: #0f172a;
+		margin: 0 0 2px;
+		line-height: 1.3;
+	}
+
+	.wkodooconn-mapping-desc {
+		font-size: 13px;
+		color: #64748b;
+		margin: 0;
+		line-height: 1.4;
+	}
+}
+
+.wkodooconn-mapping-header-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+
+	/* Button: Map Category with vertically centered icon & text */
+	.wkodooconn-btn-map-category {
+		display: inline-flex !important;
+		align-items: center !important;
+		justify-content: center !important;
+		height: 34px !important;
+		min-height: 34px !important;
+		padding: 0 14px !important;
+		font-size: 13px !important;
+		font-weight: 600 !important;
+		line-height: 1 !important;
+		gap: 6px !important;
+		background: #0284c7 !important;
+		border-color: #0284c7 !important;
+		color: #ffffff !important;
+		cursor: pointer !important;
+		box-sizing: border-box !important;
+
+		&:hover,
+		&:focus {
+			background: #0369a1 !important;
+			border-color: #0369a1 !important;
+			color: #ffffff !important;
+		}
+
+		span {
+			display: inline-flex !important;
+			align-items: center !important;
+			line-height: 1 !important;
+			margin: 0 !important;
+			padding: 0 !important;
+		}
+
+		.dashicons {
+			font-size: 16px !important;
+			width: 16px !important;
+			height: 16px !important;
+			line-height: 1 !important;
+			margin: 0 !important;
+			padding: 0 !important;
+			position: static !important;
+			top: 0 !important;
+			display: inline-flex !important;
+			align-items: center !important;
+			justify-content: center !important;
+			vertical-align: middle !important;
+		}
+	}
+
+	/* Refresh Button: Fixed, stable, perfectly centered */
+	.wkodooconn-btn-refresh {
+		display: inline-flex !important;
+		align-items: center !important;
+		justify-content: center !important;
+		width: 32px !important;
+		height: 34px !important;
+		min-height: 34px !important;
+		min-width: 32px !important;
+		max-width: 32px !important;
+		padding: 0 !important;
+		border-radius: 4px !important;
+		border: 1px solid #cbd5e1 !important;
+		background: #ffffff !important;
+		color: #475569 !important;
+		cursor: pointer !important;
+		flex-shrink: 0 !important;
+		overflow: hidden !important;
+		box-sizing: border-box !important;
+		transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+
+		&:hover:not(:disabled) {
+			background: #f8fafc !important;
+			color: #0f172a !important;
+			border-color: #94a3b8 !important;
+		}
+
+		&:disabled {
+			opacity: 0.6 !important;
+			cursor: not-allowed !important;
+		}
+
+		.dashicons {
+			font-size: 16px !important;
+			width: 16px !important;
+			height: 16px !important;
+			line-height: 16px !important;
+			margin: 0 !important;
+			padding: 0 !important;
+			display: inline-flex !important;
+			align-items: center !important;
+			justify-content: center !important;
+			transform-origin: 50% 50% !important;
+		}
+
+		.dashicons.wkodooconn-spin {
+			display: inline-flex !important;
+			animation: wkodooconn-spin-fixed 0.85s linear infinite !important;
+			transform-origin: 50% 50% !important;
+		}
+	}
+}
+
+/* Stable rotation keyframes */
+@keyframes wkodooconn-spin-fixed {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+/* Dynamic Mapping Rows Container */
+.wkodooconn-mapping-rows-container {
+	margin-top: 18px;
+	padding-top: 18px;
+	border-top: 1px solid #f1f5f9;
+}
+
+.wkodooconn-mapping-rows-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.wkodooconn-mapping-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 14px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+	transition: background-color 0.15s, border-color 0.15s;
+
+	&:hover {
+		background: #f1f5f9;
+		border-color: #cbd5e1;
+	}
+
+	.wkodooconn-row-index {
+		font-size: 12px;
+		font-weight: 700;
+		color: #64748b;
+		width: 24px;
+		text-align: center;
+		flex-shrink: 0;
+	}
+
+	.wkodooconn-row-field {
+		flex: 1;
+		min-width: 0;
+
+		.wkodooconn-row-select {
+			width: 100%;
+			height: 36px;
+			padding: 4px 10px;
+			font-size: 13px;
+			color: #0f172a;
+			background: #ffffff;
+			border: 1px solid #cbd5e1;
+			border-radius: 5px;
+			max-width: 100%;
+			box-sizing: border-box;
+
+			&:focus {
+				border-color: #0284c7;
+				box-shadow: 0 0 0 1px #0284c7;
+				outline: none;
+			}
+		}
+	}
+
+	.wkodooconn-row-arrow {
+		color: #94a3b8;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-shrink: 0;
+
+		.dashicons {
+			font-size: 18px;
+			width: 18px;
+			height: 18px;
+			line-height: 18px;
+		}
+	}
+
+	.wkodooconn-remove-row-btn {
+		background: transparent;
+		border: none;
+		color: #94a3b8;
+		cursor: pointer;
+		padding: 6px;
+		border-radius: 4px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-shrink: 0;
+		transition: all 0.15s;
+
+		&:hover {
+			color: #dc2626;
+			background: #fee2e2;
+		}
+
+		.dashicons {
+			font-size: 16px;
+			width: 16px;
+			height: 16px;
+			line-height: 16px;
+		}
+	}
+
+	@media (max-width: 782px) {
+		display: grid !important;
+		grid-template-columns: 1fr auto !important;
+		grid-template-areas:
+			"index remove"
+			"wc    wc"
+			"arrow arrow"
+			"odoo  odoo";
+		gap: 8px !important;
+		padding: 12px 14px !important;
+		width: 100% !important;
+		box-sizing: border-box !important;
+
+		.wkodooconn-row-index {
+			grid-area: index;
+			text-align: left !important;
+			width: auto !important;
+			font-size: 13px !important;
+			color: #334155 !important;
+			line-height: 24px !important;
+		}
+
+		.wkodooconn-remove-row-btn {
+			grid-area: remove;
+			justify-self: end !important;
+			padding: 4px !important;
+			margin: 0 !important;
+		}
+
+		.wkodooconn-field-wc,
+		.wkodooconn-row-field:first-of-type,
+		.wkodooconn-row-field:nth-of-type(1) {
+			grid-area: wc !important;
+			width: 100% !important;
+			min-width: 0 !important;
+			box-sizing: border-box !important;
+		}
+
+		.wkodooconn-row-arrow {
+			grid-area: arrow !important;
+			justify-self: center !important;
+			height: 18px !important;
+			padding: 2px 0 !important;
+
+			.dashicons {
+				transform: rotate(90deg) !important;
+			}
+		}
+
+		.wkodooconn-field-odoo,
+		.wkodooconn-row-field:last-of-type,
+		.wkodooconn-row-field:nth-of-type(3) {
+			grid-area: odoo !important;
+			width: 100% !important;
+			min-width: 0 !important;
+			box-sizing: border-box !important;
+		}
+
+		.wkodooconn-row-field {
+			width: 100% !important;
+			min-width: 0 !important;
+			box-sizing: border-box !important;
+
+			.wkodooconn-row-select,
+			select {
+				width: 100% !important;
+				min-width: 100% !important;
+				max-width: 100% !important;
+				box-sizing: border-box !important;
+				display: block !important;
+			}
+		}
+	}
+}
+
+/* Mapping Rows Footer Bar */
+.wkodooconn-mapping-rows-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-top: 14px;
+	padding-top: 12px;
+	flex-wrap: wrap;
+
+	.wkodooconn-rows-actions-left {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		flex-wrap: wrap;
+
+		.wkodooconn-btn-add-row,
+		.wkodooconn-btn-save-mappings {
+			display: inline-flex !important;
+			align-items: center !important;
+			justify-content: center !important;
+			height: 34px !important;
+		min-height: 34px !important;
+			padding: 0 14px !important;
+			font-size: 13px !important;
+			font-weight: 600 !important;
+			line-height: 1 !important;
+			gap: 6px !important;
+			box-sizing: border-box !important;
+			cursor: pointer !important;
+
+			span {
+				display: inline-flex !important;
+				align-items: center !important;
+				line-height: 1 !important;
+				margin: 0 !important;
+				padding: 0 !important;
+			}
+
+			.dashicons {
+				font-size: 16px !important;
+				width: 16px !important;
+				height: 16px !important;
+				line-height: 1 !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				position: static !important;
+				top: 0 !important;
+				display: inline-flex !important;
+				align-items: center !important;
+				justify-content: center !important;
+				vertical-align: middle !important;
+			}
+		}
+
+		.wkodooconn-btn-add-row {
+			background: #ffffff !important;
+			border: 1px solid #cbd5e1 !important;
+			color: #0f172a !important;
+
+			&:hover:not(:disabled),
+			&:focus:not(:disabled) {
+				background: #f8fafc !important;
+				color: #0f172a !important;
+				border-color: #94a3b8 !important;
+			}
+		}
+
+		.wkodooconn-btn-save-mappings {
+			background: #0284c7 !important;
+			border-color: #0284c7 !important;
+			color: #ffffff !important;
+
+			&:hover:not(:disabled),
+			&:focus:not(:disabled) {
+				background: #0369a1 !important;
+				border-color: #0369a1 !important;
+				color: #ffffff !important;
+			}
+
+			&:disabled {
+				opacity: 0.6 !important;
+				background: #0284c7 !important;
+				border-color: #0284c7 !important;
+				color: #ffffff !important;
+				cursor: not-allowed !important;
+			}
+
+			.components-spinner {
+				margin: 0 6px 0 0 !important;
+				width: 16px !important;
+				height: 16px !important;
+				vertical-align: middle !important;
+			}
+		}
+	}
+
+	.wkodooconn-rows-hint {
+		font-size: 12px;
+		color: #64748b;
+	}
+
+	@media (max-width: 782px) {
+		flex-direction: column !important;
+		align-items: stretch !important;
+		gap: 12px !important;
+
+		.wkodooconn-rows-actions-left {
+			display: flex !important;
+			flex-direction: column !important;
+			width: 100% !important;
+			gap: 8px !important;
+
+			.wkodooconn-btn-add-row,
+			.wkodooconn-btn-save-mappings {
+				width: 100% !important;
+				justify-content: center !important;
+				height: 38px !important;
+				min-height: 38px !important;
+			}
+		}
+
+		.wkodooconn-rows-hint {
+			text-align: center !important;
+			font-size: 12px !important;
+		}
+	}
+}
+
+/* ==========================================================================
+   WordPress List Table Wrapper & Enhancements
+   ========================================================================== */
+.wkodooconn-list-table-wrap {
+	margin-top: 10px;
+
+	.subsubsub {
+		margin-bottom: 8px;
+	}
+
+	.search-box {
+		margin-bottom: 8px;
+
+		input[type="search"] {
+			height: 30px;
+			font-size: 13px;
+		}
+	}
+
+	.tablenav {
+		height: auto;
+		min-height: 30px;
+		padding: 6px 0;
+
+		.bulkactions {
+			select {
+				height: 30px;
+				font-size: 13px;
+				margin-right: 4px;
+			}
+		}
+
+		.wkodooconn-selected-count-label {
+			margin-left: 10px;
+			font-size: 12px;
+			font-weight: 600;
+			color: #0284c7;
+		}
+	}
+
+	.wp-list-table {
+		background: #ffffff;
+		border: 1px solid #c3c4c7;
+		box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+
+		thead th,
+		tfoot th {
+			font-weight: 600;
+			color: #2c3338;
+		}
+
+		tbody tr:hover {
+			background-color: #f6f7f7;
+		}
+
+		td.column-name {
+			.row-title {
+				font-weight: 600;
+				color: #0f172a;
+			}
+
+			.row-actions {
+				margin-top: 4px;
+
+				.button-link {
+					padding: 0;
+					font-size: 12px;
+					line-height: 1.5;
+					text-decoration: none;
+					cursor: pointer;
+
+					&:hover {
+						text-decoration: underline;
+					}
+
+					&.submitdelete {
+						color: #b32d2e;
+
+						&:hover {
+							color: #dc2626;
+						}
+					}
+				}
+			}
+		}
+
+		td.column-odoo_cat {
+			.wkodooconn-odoo-cat-label {
+				display: inline-flex;
+				align-items: center;
+				color: #0f172a;
+				font-weight: 500;
+			}
+		}
+
+		td.column-odoo_id code {
+			background: #f1f5f9;
+			color: #0f172a;
+			padding: 2px 6px;
+			border-radius: 3px;
+			font-size: 11px;
+			border: 1px solid #e2e8f0;
+		}
+	}
+}
+
+/* Status Badges in List Table */
+.wkodooconn-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 9999px;
+	line-height: 1.4;
+	white-space: nowrap;
+
+	.dashicons {
+		font-size: 12px;
+		width: 12px;
+		height: 12px;
+		line-height: 12px;
+	}
+
+	&--connected {
+		background: #dcfce7;
+		color: #166534;
+		border: 1px solid #bbf7d0;
+	}
+
+	&--unmapped {
+		background: #f1f5f9;
+		color: #64748b;
+		border: 1px solid #e2e8f0;
+	}
+}
+
+/* ==========================================================================
+   Pro Features Section: Clean Card-Like Design
+   ========================================================================== */
+
+
+/* ==========================================================================
+   Category Tab Layout Modes (2-Column with Sticky Sidebar vs Full Width)
+   ========================================================================== */
+.wkodooconn-category-layout-grid {
+	display: grid;
+	grid-template-columns: 1fr 340px;
+	gap: 20px;
+	align-items: start;
+
+	@media (max-width: 1080px) {
+		grid-template-columns: 1fr;
+	}
+}
+
+.wkodooconn-category-left-col {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	min-width: 0;
+}
+
+.wkodooconn-category-right-col {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	position: sticky;
+	top: 32px;
+}
+
+.wkodooconn-category-layout-full {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	width: 100%;
+}

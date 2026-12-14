@@ -1,0 +1,31 @@
+/**
+ * Theme & Layout Variables
+ *
+ * @package Webkul_Data_Sync_For_Odoo_And_WooCommerce
+ */
+
+// Colors.
+$color-primary: #0284c7;
+$color-primary-hover: #0369a1;
+$color-card-bg: #ffffff;
+$color-border: #e2e8f0;
+$color-divider: #e2e8f0;
+$color-text: #0f172a;
+$color-text-muted: #64748b;
+$color-success: #10b981;
+$color-error: #ef4444;
+$color-danger: #ef4444;
+$color-danger-hover: #dc2626;
+$color-required: #ef4444;
+
+// Spacing.
+$spacing-xs: 5px;
+$spacing-sm: 10px;
+$spacing-md: 15px;
+$spacing-lg: 20px;
+$spacing-xl: 25px;
+
+// Shadows & Radii.
+$card-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+$card-border-radius: 8px;
+$max-container-width: 100%;

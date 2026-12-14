@@ -1,0 +1,28 @@
+{
+  "name": "webkul-data-sync-for-odoo-and-woocommerce",
+  "version": "1.0.0",
+  "description": "Webkul Data Sync for Odoo and WooCommerce",
+  "main": "assets/js/admin.js",
+  "scripts": {
+    "build": "(webpack --mode production && npm run make-pot && node -e \"console.log('\\x1b[32m%s\\x1b[0m', '✅ Build successful!')\") || (node -e \"console.error('\\x1b[31m%s\\x1b[0m', '❌ Build failed!')\" && exit 1)",
+    "start": "webpack --mode development --watch",
+    "make-pot": "php -d error_reporting=\"E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED\" $(which wp) i18n make-pot . languages/webkul-data-sync-for-odoo-and-woocommerce.pot --slug=webkul-data-sync-for-odoo-and-woocommerce --exclude=\"node_modules,tests,assets/css\"",
+    "package": "node scripts/package-plugin.js"
+  },
+  "author": "Webkul",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "babel-loader": "^9.1.3",
+    "css-loader": "^6.10.0",
+    "css-minimizer-webpack-plugin": "^5.0.1",
+    "mini-css-extract-plugin": "^2.8.1",
+    "sass": "^1.71.1",
+    "sass-loader": "^14.1.1",
+    "terser-webpack-plugin": "^5.3.10",
+    "webpack": "^5.90.3",
+    "webpack-cli": "^5.1.4",
+    "yazl": "3.3.1"
+  }
+}

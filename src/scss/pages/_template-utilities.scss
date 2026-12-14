@@ -1,0 +1,120 @@
+/** Shared presentation utilities for server-rendered admin templates.
+ * Keep runtime visibility overrides in JavaScript effective: do not add !important.
+ */
+.wkodooconn-wrap .wkodooconn-u-align-items-center { align-items: center; }
+.wkodooconn-wrap .wkodooconn-u-background-hex-0f172a { background: #0f172a; }
+.wkodooconn-wrap .wkodooconn-u-background-hex-f1f5f9 { background: #f1f5f9; }
+.wkodooconn-wrap .wkodooconn-u-background-hex-fff { background: #fff; }
+.wkodooconn-wrap .wkodooconn-u-background-hex-fff5f5 { background: #fff5f5; }
+.wkodooconn-wrap .wkodooconn-u-background-hex-ffffff { background: #ffffff; }
+.wkodooconn-wrap .wkodooconn-u-background-transparent { background: transparent; }
+.wkodooconn-wrap .wkodooconn-u-border-1px-solid-hex-e2e8f0 { border: 1px solid #e2e8f0; }
+.wkodooconn-wrap .wkodooconn-u-border-1px-solid-hex-fee2e2 { border: 1px solid #fee2e2; }
+.wkodooconn-wrap .wkodooconn-u-border-color-hex-cbd5e1 { border-color: #cbd5e1; }
+.wkodooconn-wrap .wkodooconn-u-border-color-hex-e2e8f0 { border-color: #e2e8f0; }
+.wkodooconn-wrap .wkodooconn-u-border-color-hex-fca5a5 { border-color: #fca5a5; }
+.wkodooconn-wrap .wkodooconn-u-border-none { border: none; }
+.wkodooconn-wrap .wkodooconn-u-border-radius-4px { border-radius: 4px; }
+.wkodooconn-wrap .wkodooconn-u-border-radius-6px { border-radius: 6px; }
+.wkodooconn-wrap .wkodooconn-u-border-radius-8px { border-radius: 8px; }
+.wkodooconn-wrap .wkodooconn-u-box-shadow-0-1px-3px-rgba-15-23-42-0-04 { box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04); }
+.wkodooconn-wrap .wkodooconn-u-color-hex-0284c7 { color: #0284c7; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-0f172a { color: #0f172a; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-16a34a { color: #16a34a; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-1e293b { color: #1e293b; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-38bdf8 { color: #38bdf8; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-475569 { color: #475569; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-64748b { color: #64748b; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-94a3b8 { color: #94a3b8; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-991b1b { color: #991b1b; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-b32d2e { color: #b32d2e; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-b45309 { color: #b45309; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-b91c1c { color: #b91c1c; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-dc2626 { color: #dc2626; }
+.wkodooconn-wrap .wkodooconn-u-color-hex-e2e8f0 { color: #e2e8f0; }
+.wkodooconn-wrap .wkodooconn-u-display-block { display: block; }
+.wkodooconn-wrap .wkodooconn-u-display-flex { display: flex; }
+.wkodooconn-wrap .wkodooconn-u-display-inline-flex { display: inline-flex; }
+.wkodooconn-wrap .wkodooconn-u-display-none { display: none; }
+.wkodooconn-wrap .wkodooconn-u-flex-direction-column { flex-direction: column; }
+.wkodooconn-wrap .wkodooconn-u-font-family-monospace { font-family: monospace; }
+.wkodooconn-wrap .wkodooconn-u-font-size-11px { font-size: 11px; }
+.wkodooconn-wrap .wkodooconn-u-font-size-12px { font-size: 12px; }
+.wkodooconn-wrap .wkodooconn-u-font-size-13px { font-size: 13px; }
+.wkodooconn-wrap .wkodooconn-u-font-size-14px { font-size: 14px; }
+.wkodooconn-wrap .wkodooconn-u-font-size-16px { font-size: 16px; }
+.wkodooconn-wrap .wkodooconn-u-font-size-20px { font-size: 20px; }
+.wkodooconn-wrap .wkodooconn-u-font-size-24px { font-size: 24px; }
+.wkodooconn-wrap .wkodooconn-u-font-weight-500 { font-weight: 500; }
+.wkodooconn-wrap .wkodooconn-u-font-weight-600 { font-weight: 600; }
+.wkodooconn-wrap .wkodooconn-u-font-weight-700 { font-weight: 700; }
+.wkodooconn-wrap .wkodooconn-u-gap-12px { gap: 12px; }
+.wkodooconn-wrap .wkodooconn-u-gap-20px { gap: 20px; }
+.wkodooconn-wrap .wkodooconn-u-gap-4px { gap: 4px; }
+.wkodooconn-wrap .wkodooconn-u-gap-6px { gap: 6px; }
+.wkodooconn-wrap .wkodooconn-u-gap-8px { gap: 8px; }
+.wkodooconn-wrap .wkodooconn-u-height-16px { height: 16px; }
+.wkodooconn-wrap .wkodooconn-u-height-480px { height: 480px; }
+.wkodooconn-wrap .wkodooconn-u-justify-content-flex-start { justify-content: flex-start; }
+.wkodooconn-wrap .wkodooconn-u-justify-content-space-between { justify-content: space-between; }
+.wkodooconn-wrap .wkodooconn-u-line-height-1-2 { line-height: 1.2; }
+.wkodooconn-wrap .wkodooconn-u-line-height-1-6 { line-height: 1.6; }
+.wkodooconn-wrap .wkodooconn-u-line-height-40px { line-height: 40px; }
+.wkodooconn-wrap .wkodooconn-u-margin-0 { margin: 0; }
+.wkodooconn-wrap .wkodooconn-u-margin-0-0-10px-0 { margin: 0 0 10px 0; }
+.wkodooconn-wrap .wkodooconn-u-margin-0-0-15px-0 { margin: 0 0 15px 0; }
+.wkodooconn-wrap .wkodooconn-u-margin-0-0-20px-0 { margin: 0 0 20px 0; }
+.wkodooconn-wrap .wkodooconn-u-margin-0-0-4px { margin: 0 0 4px; }
+.wkodooconn-wrap .wkodooconn-u-margin-16px-0 { margin: 16px 0; }
+.wkodooconn-wrap .wkodooconn-u-margin-16px-0-20px { margin: 16px 0 20px; }
+.wkodooconn-wrap .wkodooconn-u-margin-4px-0-0-0 { margin: 4px 0 0 0; }
+.wkodooconn-wrap .wkodooconn-u-margin-bottom-12px { margin-bottom: 12px; }
+.wkodooconn-wrap .wkodooconn-u-margin-bottom-16px { margin-bottom: 16px; }
+.wkodooconn-wrap .wkodooconn-u-margin-bottom-20px { margin-bottom: 20px; }
+.wkodooconn-wrap .wkodooconn-u-margin-bottom-24px { margin-bottom: 24px; }
+.wkodooconn-wrap .wkodooconn-u-margin-right-4px { margin-right: 4px; }
+.wkodooconn-wrap .wkodooconn-u-margin-top-0 { margin-top: 0; }
+.wkodooconn-wrap .wkodooconn-u-margin-top-10px { margin-top: 10px; }
+.wkodooconn-wrap .wkodooconn-u-margin-top-15px { margin-top: 15px; }
+.wkodooconn-wrap .wkodooconn-u-margin-top-16px { margin-top: 16px; }
+.wkodooconn-wrap .wkodooconn-u-margin-top-20px { margin-top: 20px; }
+.wkodooconn-wrap .wkodooconn-u-margin-top-2px { margin-top: 2px; }
+.wkodooconn-wrap .wkodooconn-u-margin-top-6px { margin-top: 6px; }
+.wkodooconn-wrap .wkodooconn-u-max-height-240px { max-height: 240px; }
+.wkodooconn-wrap .wkodooconn-u-max-height-400px { max-height: 400px; }
+.wkodooconn-wrap .wkodooconn-u-max-width-260px { max-width: 260px; }
+.wkodooconn-wrap .wkodooconn-u-max-width-320px { max-width: 320px; }
+.wkodooconn-wrap .wkodooconn-u-max-width-650px { max-width: 650px; }
+.wkodooconn-wrap .wkodooconn-u-min-width-260px { min-width: 260px; }
+.wkodooconn-wrap .wkodooconn-u-object-fit-cover { object-fit: cover; }
+.wkodooconn-wrap .wkodooconn-u-overflow-auto { overflow: auto; }
+.wkodooconn-wrap .wkodooconn-u-overflow-x-auto { overflow-x: auto; }
+.wkodooconn-wrap .wkodooconn-u-padding-16px { padding: 16px; }
+.wkodooconn-wrap .wkodooconn-u-padding-20px { padding: 20px; }
+.wkodooconn-wrap .wkodooconn-u-padding-20px-24px { padding: 20px 24px; }
+.wkodooconn-wrap .wkodooconn-u-padding-24px { padding: 24px; }
+.wkodooconn-wrap .wkodooconn-u-padding-40px { padding: 40px; }
+.wkodooconn-wrap .wkodooconn-u-text-align-center { text-align: center; }
+.wkodooconn-wrap .wkodooconn-u-text-align-right { text-align: right; }
+.wkodooconn-wrap .wkodooconn-u-text-transform-capitalize { text-transform: capitalize; }
+.wkodooconn-wrap .wkodooconn-u-vertical-align-middle { vertical-align: middle; }
+.wkodooconn-wrap .wkodooconn-u-white-space-pre-wrap { white-space: pre-wrap; }
+.wkodooconn-wrap .wkodooconn-u-width-100pct { width: 100%; }
+.wkodooconn-wrap .wkodooconn-u-width-100px { width: 100px; }
+.wkodooconn-wrap .wkodooconn-u-width-15pct { width: 15%; }
+.wkodooconn-wrap .wkodooconn-u-width-16px { width: 16px; }
+.wkodooconn-wrap .wkodooconn-u-width-180px { width: 180px; }
+.wkodooconn-wrap .wkodooconn-u-width-220px { width: 220px; }
+.wkodooconn-wrap .wkodooconn-u-width-25pct { width: 25%; }
+.wkodooconn-wrap .wkodooconn-u-width-280px { width: 280px; }
+.wkodooconn-wrap .wkodooconn-u-width-30pct { width: 30%; }
+.wkodooconn-wrap .wkodooconn-u-width-55pct { width: 55%; }
+.wkodooconn-wrap .wkodooconn-u-width-75pct { width: 75%; }
+.wkodooconn-wrap .wkodooconn-u-word-break-break-all { word-break: break-all; }
+
+.wkodooconn-wrap [data-initial-display="none"] { display: none; }
+.wkodooconn-wrap [data-initial-display="block"] { display: block; }
+.wkodooconn-wrap [data-initial-display="flex"] { display: flex; }
+.wkodooconn-wrap [data-initial-display="inline-flex"] { display: inline-flex; }
+.wkodooconn-stat-card__value[data-connection-state="connected"] { color: #10b981; }
+.wkodooconn-stat-card__value[data-connection-state="disconnected"] { color: #94a3b8; }

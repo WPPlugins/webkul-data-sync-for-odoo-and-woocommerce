@@ -1,0 +1,18 @@
+/**
+ * Admin Master Stylesheet
+ *
+ * @package Webkul_Data_Sync_For_Odoo_And_WooCommerce
+ */
+
+@use './base/variables' as *;
+@use './pages/connection' as *;
+@use './pages/category' as *;
+@use './pages/products' as *;
+@use './pages/settings' as *;
+@use './pages/admin-layout' as *;
+
+@use './pages/monitor' as *;
+
+@use './pages/admin-controls' as *;
+
+@use './pages/template-utilities' as *;

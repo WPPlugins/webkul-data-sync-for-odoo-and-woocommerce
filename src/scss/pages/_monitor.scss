@@ -1,0 +1,28 @@
+// Compact summary using standard WordPress admin colors.
+.wkodooconn-sync-monitor-pane {
+ .wkodooconn-monitor-summary { margin: 0 0 20px; }
+ .wkodooconn-monitor-summary__heading {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px;
+  h2 { margin: 0 0 4px; color: #1d2327; font-size: 14px; font-weight: 600; line-height: 1.4; }
+  p { margin: 0; color: #646970; font-size: 12px; }
+ }
+ .wkodooconn-monitor-summary__interval {
+  display: inline-flex; align-items: center; gap: 4px; color: #646970; font-size: 12px;
+  .dashicons { font-size: 14px; width: 14px; height: 14px; }
+ }
+ .wkodooconn-monitor-summary__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+ .wkodooconn-monitor-stat { min-width: 0; padding: 10px 12px; border: 1px solid #c3c4c7; background: #fff; }
+ .wkodooconn-monitor-stat__label { color: #50575e; font-size: 12px; line-height: 1.5; }
+ .wkodooconn-monitor-stat__value { margin-top: 4px; color: #1d2327; font-size: 22px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+ .wkodooconn-monitor-totals {
+  margin-bottom: 20px;
+  caption { text-align: start; margin-bottom: 8px; color: #1d2327; font-size: 13px; font-weight: 600; }
+  th, td { padding: 8px 10px; }
+  th:not(:first-child), td { text-align: end; font-variant-numeric: tabular-nums; }
+ }
+ @media (max-width: 960px) { .wkodooconn-monitor-summary__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+ @media (max-width: 600px) {
+  .wkodooconn-monitor-summary__heading { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .wkodooconn-monitor-stat__value { font-size: 20px; }
+ }
+}
